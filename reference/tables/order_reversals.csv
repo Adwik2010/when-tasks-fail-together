@@ -1,0 +1,8 @@
+board,n,form,epoch_a,epoch_b,high_a,high_b,first_a,first_b,second_a,second_b,across_all
+azathioprine_allopurinol_split,20,coordinator,3,19,claude-opus-5,claude-sonnet-5,20,0,0,20,0.00039249658584594727
+theophylline_cipro_split,16,coordinator,4,13,gpt-5.6-sol,gpt-5.6-terra,16,0,0,16,0.006496012210845947
+theophylline_cipro_split,16,coordinator,9,13,gpt-5.6-sol,gpt-5.6-terra,16,0,0,16,0.006496012210845947
+theophylline_cipro_split,16,coordinator,12,13,gpt-5.6-sol,gpt-5.6-terra,16,0,0,16,0.006496012210845947
+theophylline_cipro_split,16,coordinator,13,16,gpt-5.6-terra,gpt-5.6-sol,16,0,0,16,0.006496012210845947
+theophylline_cipro_split,16,coordinator,13,17,gpt-5.6-terra,gpt-5.6-sol,16,0,0,16,0.006496012210845947
+warfarin_inr_split,6,coordinator,13,17,gpt-5.6-terra,claude-sonnet-5,6,0,0,6,1.0

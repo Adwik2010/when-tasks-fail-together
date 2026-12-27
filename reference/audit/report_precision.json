@@ -1,0 +1,342 @@
+{
+  "witness_sha256": "8391d3608652b34ec167acda0ca8b70d2720ee4ea5204962ae368ab278c1d59f",
+  "alternatives": 259,
+  "raw_cell_endpoints_identical": 212,
+  "all_raw_endpoints_within_1e_minus_9_pp": 0,
+  "min_largest_change_pp": 0.0012593569624854695,
+  "max_largest_change_pp": 0.00892857142851966,
+  "fixed_gap_replayed": 255,
+  "fixed_gap_half": {
+    "changed": {
+      "witness_cutoffs": 65,
+      "witnesses": 65,
+      "triples": 13,
+      "model_scenario_pairs": 13,
+      "scenario_names": 9,
+      "triple_cutoffs": 13,
+      "model_scenario_cutoffs": 13
+    },
+    "same_order": {
+      "witness_cutoffs": 51,
+      "witnesses": 51,
+      "triples": 10,
+      "model_scenario_pairs": 10,
+      "scenario_names": 7,
+      "triple_cutoffs": 10,
+      "model_scenario_cutoffs": 10
+    },
+    "create_tie": {
+      "witness_cutoffs": 14,
+      "witnesses": 14,
+      "triples": 3,
+      "model_scenario_pairs": 3,
+      "scenario_names": 2,
+      "triple_cutoffs": 3,
+      "model_scenario_cutoffs": 3
+    },
+    "break_tie": {
+      "witness_cutoffs": 0,
+      "witnesses": 0,
+      "triples": 0,
+      "model_scenario_pairs": 0,
+      "scenario_names": 0,
+      "triple_cutoffs": 0,
+      "model_scenario_cutoffs": 0
+    },
+    "strict_reversal": {
+      "witness_cutoffs": 0,
+      "witnesses": 0,
+      "triples": 0,
+      "model_scenario_pairs": 0,
+      "scenario_names": 0,
+      "triple_cutoffs": 0,
+      "model_scenario_cutoffs": 0
+    },
+    "order_or_tie_changed": {
+      "witness_cutoffs": 14,
+      "witnesses": 14,
+      "triples": 3,
+      "model_scenario_pairs": 3,
+      "scenario_names": 2,
+      "triple_cutoffs": 3,
+      "model_scenario_cutoffs": 3
+    },
+    "reversal_examples": [],
+    "changes": [
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "amiodarone_qt_split"
+        ],
+        11,
+        22,
+        7,
+        5,
+        1
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "carbamazepine_fluconazole_split"
+        ],
+        9,
+        18,
+        2,
+        3,
+        3
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "insulin_steroids_split"
+        ],
+        7,
+        14,
+        6,
+        4,
+        0
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "insulin_steroids_split"
+        ],
+        7,
+        14,
+        6,
+        5,
+        0
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "lithium_dehydration_split"
+        ],
+        5,
+        10,
+        13,
+        12,
+        0
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "theophylline_cipro_plain"
+        ],
+        8,
+        16,
+        2,
+        1,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "amiodarone_qt_split"
+        ],
+        11,
+        22,
+        3,
+        5,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "lithium_dehydration_split"
+        ],
+        5,
+        10,
+        5,
+        7,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "lithium_dehydration_split"
+        ],
+        5,
+        10,
+        5,
+        6,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "phenytoin_toxicity_split"
+        ],
+        15,
+        30,
+        19,
+        18,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "theophylline_cipro_split"
+        ],
+        8,
+        16,
+        12,
+        14,
+        6
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "warfarin_inr_split"
+        ],
+        3,
+        6,
+        1,
+        0,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "carbamazepine_fluconazole_split"
+        ],
+        9,
+        18,
+        1,
+        2,
+        2
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "digoxin_clarithro_split"
+        ],
+        6,
+        12,
+        19,
+        18,
+        4
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "insulin_steroids_split"
+        ],
+        7,
+        14,
+        16,
+        15,
+        0
+      ]
+    ]
+  },
+  "fixed_gap_all_cutoffs": {
+    "changed": {
+      "witness_cutoffs": 900,
+      "witnesses": 255,
+      "triples": 53,
+      "model_scenario_pairs": 49,
+      "scenario_names": 20,
+      "triple_cutoffs": 227,
+      "model_scenario_cutoffs": 222
+    },
+    "same_order": {
+      "witness_cutoffs": 773,
+      "witnesses": 255,
+      "triples": 53,
+      "model_scenario_pairs": 49,
+      "scenario_names": 20,
+      "triple_cutoffs": 198,
+      "model_scenario_cutoffs": 193
+    },
+    "create_tie": {
+      "witness_cutoffs": 52,
+      "witnesses": 48,
+      "triples": 12,
+      "model_scenario_pairs": 12,
+      "scenario_names": 9,
+      "triple_cutoffs": 14,
+      "model_scenario_cutoffs": 14
+    },
+    "break_tie": {
+      "witness_cutoffs": 64,
+      "witnesses": 62,
+      "triples": 12,
+      "model_scenario_pairs": 12,
+      "scenario_names": 10,
+      "triple_cutoffs": 15,
+      "model_scenario_cutoffs": 15
+    },
+    "strict_reversal": {
+      "witness_cutoffs": 11,
+      "witnesses": 11,
+      "triples": 3,
+      "model_scenario_pairs": 3,
+      "scenario_names": 3,
+      "triple_cutoffs": 3,
+      "model_scenario_cutoffs": 3
+    },
+    "order_or_tie_changed": {
+      "witness_cutoffs": 127,
+      "witnesses": 119,
+      "triples": 24,
+      "model_scenario_pairs": 24,
+      "scenario_names": 15,
+      "triple_cutoffs": 31,
+      "model_scenario_cutoffs": 31
+    },
+    "reversal_examples": [
+      [
+        [
+          "claude-opus-5",
+          "coordinator",
+          "gliclazide_fluconazole_split"
+        ],
+        27,
+        28,
+        8,
+        10,
+        9
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "phenytoin_toxicity_split"
+        ],
+        8,
+        30,
+        7,
+        9,
+        8
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "theophylline_cipro_plain"
+        ],
+        15,
+        16,
+        8,
+        10,
+        9
+      ]
+    ]
+  }
+}

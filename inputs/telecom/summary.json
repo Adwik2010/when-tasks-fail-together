@@ -1,0 +1,82 @@
+{
+  "claude-3-7-sonnet-20250219": {
+    "figure_3": [
+      0.49,
+      0.37,
+      0.31,
+      0.25
+    ],
+    "raw_pass_k": [
+      0.4934210526315789,
+      0.3742690058479532,
+      0.30701754385964913,
+      0.2543859649122807
+    ],
+    "raw_runs": 456,
+    "raw_successes": 225,
+    "raw_tasks": 114,
+    "retained": 72,
+    "retained_by_issue": {
+      "mms": 30,
+      "mobile_data": 36,
+      "service": 6
+    },
+    "terminations": {
+      "max_steps": 1,
+      "user_stop": 455
+    }
+  },
+  "gpt-4.1-2025-04-14": {
+    "figure_3": [
+      0.34,
+      0.26,
+      0.22,
+      0.19
+    ],
+    "raw_pass_k": [
+      0.34210526315789475,
+      0.25877192982456143,
+      0.21929824561403508,
+      0.19298245614035087
+    ],
+    "raw_runs": 456,
+    "raw_successes": 156,
+    "raw_tasks": 114,
+    "retained": 70,
+    "retained_by_issue": {
+      "mms": 30,
+      "mobile_data": 34,
+      "service": 6
+    },
+    "terminations": {
+      "max_steps": 3,
+      "user_stop": 453
+    }
+  },
+  "o4-mini-2025-04-16": {
+    "figure_3": [
+      0.42,
+      0.33,
+      0.29,
+      0.26
+    ],
+    "raw_pass_k": [
+      0.42105263157894735,
+      0.32894736842105265,
+      0.28728070175438597,
+      0.2631578947368421
+    ],
+    "raw_runs": 456,
+    "raw_successes": 192,
+    "raw_tasks": 114,
+    "retained": 72,
+    "retained_by_issue": {
+      "mms": 30,
+      "mobile_data": 36,
+      "service": 6
+    },
+    "terminations": {
+      "user_stop": 456
+    }
+  }
+}

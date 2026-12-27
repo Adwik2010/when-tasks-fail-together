@@ -1,0 +1,4 @@
+{
+  "synthetic_exact_cases": 256,
+  "scope": "all cells may be dependent within each independent block"
+}

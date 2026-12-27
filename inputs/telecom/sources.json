@@ -1,0 +1,350 @@
+{
+  "release": "37199f36924c8896f5e048360691f8476cd89ba1",
+  "license": "MIT",
+  "license_url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/LICENSE",
+  "listing": "https://api.github.com/repos/sierra-research/tau2-bench/git/trees/37199f36924c8896f5e048360691f8476cd89ba1?recursive=1",
+  "telecom_four_trial_fixed_user": [
+    {
+      "path": "data/tau2/results/final/claude-3-7-sonnet-20250219_telecom_default_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 41190190,
+      "git_blob_sha1": "25242a9374cc025c219fbd7b8eec94d48acd8ac5"
+    },
+    {
+      "path": "data/tau2/results/final/gpt-4.1-2025-04-14_telecom_default_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 37463627,
+      "git_blob_sha1": "bce33ce98057cb58d22815d328396d41bf9ef1ba"
+    },
+    {
+      "path": "data/tau2/results/final/gpt-4.1-2025-04-14_telecom_no-user-op_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 17661055,
+      "git_blob_sha1": "a28f81a72a130e6c13a886c96fd39bc2696bc26a"
+    },
+    {
+      "path": "data/tau2/results/final/gpt-4.1-2025-04-14_telecom_no-user_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 20424962,
+      "git_blob_sha1": "adf312d7d06d79e385991a9a6526681631059bd2"
+    },
+    {
+      "path": "data/tau2/results/final/gpt-4.1-2025-04-14_telecom_op_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 27807798,
+      "git_blob_sha1": "9f1d32c27e551cdd601950990eb8f5d828489da8"
+    },
+    {
+      "path": "data/tau2/results/final/gpt-4.1-mini-2025-04-14_telecom_base_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 51038687,
+      "git_blob_sha1": "dbf2417f7878315b80fc9c9605a9dbf93fe04fd6"
+    },
+    {
+      "path": "data/tau2/results/final/o4-mini-2025-04-16_telecom_default_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 36801670,
+      "git_blob_sha1": "17d091253fb096b00dfa62a1e8858cdbdae1e007"
+    },
+    {
+      "path": "data/tau2/results/final/o4-mini-2025-04-16_telecom_no-user-op_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 12921123,
+      "git_blob_sha1": "ea8c72c5d42699cfb6e81f9bedfeb582e00ddb2b"
+    },
+    {
+      "path": "data/tau2/results/final/o4-mini-2025-04-16_telecom_no-user_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 19167803,
+      "git_blob_sha1": "c2229c815437b5414a51cf84609bb64752f62a21"
+    },
+    {
+      "path": "data/tau2/results/final/o4-mini-2025-04-16_telecom_op_gpt-4.1-2025-04-14_4trials.json",
+      "body_bytes": 18335869,
+      "git_blob_sha1": "491fe17d71a2dd511071d80f8c5dce74f2ed28ee"
+    }
+  ],
+  "body_bytes": 116447901,
+  "approx_header_bytes": 26664,
+  "requests": [
+    {
+      "utc": "2026-12-26T18:17:51.278042+00:00",
+      "url": "https://api.github.com/repos/sierra-research/tau2-bench/git/trees/37199f36924c8896f5e048360691f8476cd89ba1?recursive=1",
+      "status": 200,
+      "body_bytes": 62097,
+      "header_bytes": 1320,
+      "sha256": "e0daedae7bce176f3a341a4da5d777009486e23aaa3d54357c4724c89fee84e6",
+      "role": "tree"
+    },
+    {
+      "utc": "2026-12-26T18:17:58.242965+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/LICENSE",
+      "status": 200,
+      "body_bytes": 1072,
+      "header_bytes": 907,
+      "sha256": "e67c5aa0074dfcaefd3c3a1aedb94cb539234aecd15d5a972574e3200e6252fe",
+      "git_blob_sha1": "f0323a32227c1327820da33d2fb9d3338a27ac84",
+      "role": "license"
+    },
+    {
+      "utc": "2026-12-26T18:17:58.483208+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/data/tau2/domains/telecom/tasks.json",
+      "status": 200,
+      "body_bytes": 659069,
+      "header_bytes": 910,
+      "sha256": "192a2c143b3b512c37c3775fdf6c5040c33717388620c38b140c731dc6153cd7",
+      "git_blob_sha1": "87b904294c773f6f937777e375179d0343b4f541",
+      "role": "data"
+    },
+    {
+      "utc": "2026-12-26T18:17:58.645161+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/data_model/simulation.py",
+      "status": 200,
+      "body_bytes": 13181,
+      "header_bytes": 909,
+      "sha256": "fff1b79292732029f0f5138b13e755e4079e0336ca4554acf19f703a79dc0c76",
+      "git_blob_sha1": "8ae2e182e77f9ea0617c94b5ee9ff182acc616ce",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:17:58.803366+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/data_model/tasks.py",
+      "status": 200,
+      "body_bytes": 16167,
+      "header_bytes": 905,
+      "sha256": "3fd0cc037d0591a64d03e59e916dc08351107b8699f6c74d73d5839f60cc3470",
+      "git_blob_sha1": "15a6fa28e86f9c91b7feecdc5ab2beb486762a4f",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:17:59.098664+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/tasks/const.py",
+      "status": 200,
+      "body_bytes": 2204,
+      "header_bytes": 908,
+      "sha256": "1f7100229a56c86ea2f47d6c78fe26f7e0fbab65ad91150f9436f0fee09d7784",
+      "git_blob_sha1": "8c41d7dcd61287c38156244017e9d9315e003614",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:17:59.270060+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/tasks/create_tasks.py",
+      "status": 200,
+      "body_bytes": 3639,
+      "header_bytes": 908,
+      "sha256": "7ce75c5afc869a344985e68f7725d18709e51f6aa1233a91e5d387ba45bfac59",
+      "git_blob_sha1": "1c62bfaf1ba2b07cc531e4ae25d07ca6b83de8ef",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:17:59.423265+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/tasks/manager.py",
+      "status": 200,
+      "body_bytes": 8850,
+      "header_bytes": 907,
+      "sha256": "c635086e0eaf037baf17826c20b806341506360236bc0b45d415f4f3ac95af9a",
+      "git_blob_sha1": "3e187f685ccb64433df788f35e54287a23a60b54",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:17:59.572263+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/tasks/mms_issues.py",
+      "status": 200,
+      "body_bytes": 10313,
+      "header_bytes": 908,
+      "sha256": "f7350a6771ac28464ee392731f741486b421126ddf907082891d2cfc4a739b24",
+      "git_blob_sha1": "d4e084c1bbbbd9c3cb7888f2eafd11cb240405e0",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:17:59.724261+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/tasks/mobile_data_issues.py",
+      "status": 200,
+      "body_bytes": 16347,
+      "header_bytes": 908,
+      "sha256": "2c5169d82c6fad894ffd9447b98c249312155354d428fb3d3f373176b82fd667",
+      "git_blob_sha1": "c74f6c419d22b9c57ae4d913f39e0be9765af3ed",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:17:59.874372+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/tasks/service_issues.py",
+      "status": 200,
+      "body_bytes": 14396,
+      "header_bytes": 909,
+      "sha256": "a646ab516cdd7f9a3716dfa9acd7ca60741bb7db81494c26c2c988f2efe3db2a",
+      "git_blob_sha1": "8bc3dbc7cf056824cfa8e30b262909f0bcfce91e",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:00.068619+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/tasks/utils.py",
+      "status": 200,
+      "body_bytes": 4162,
+      "header_bytes": 908,
+      "sha256": "aaf9ee7d1e3699918292902951ca929ff7d0e7d7a2c8f782a0bd14e3bf13ca26",
+      "git_blob_sha1": "803c6466e2c1322e0952a474efe584efb5f9e57b",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:00.157658+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/tools.py",
+      "status": 200,
+      "body_bytes": 26442,
+      "header_bytes": 909,
+      "sha256": "388552434d1b8225e33e7958bdb6efccfe92b49e11d1838568d9b559514e9d01",
+      "git_blob_sha1": "c531b4c717233285271f3c4039961a6a8e562ed6",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:00.353309+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/user_data_model.py",
+      "status": 200,
+      "body_bytes": 15172,
+      "header_bytes": 907,
+      "sha256": "27be0006694e9a740dd378f42099d6d1afecbd445f7906aedcd1f800087377c2",
+      "git_blob_sha1": "78288cfc3f27cef39b4f7016d6b4646480338ecf",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:00.489232+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/user_tools.py",
+      "status": 200,
+      "body_bytes": 48531,
+      "header_bytes": 909,
+      "sha256": "03fa751eeea3734313a3f5274223d42750fd5c1a28f2624265a678f271ac309d",
+      "git_blob_sha1": "a79447b0af1abbe23caeaaefa79b34432279f942",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:00.663293+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/evaluator/evaluator.py",
+      "status": 200,
+      "body_bytes": 5079,
+      "header_bytes": 904,
+      "sha256": "cb737f2c2646a4fa75b6134bc13a4174da7b8e74a9a7db8aeeccb876b5ae808a",
+      "git_blob_sha1": "11b196fcc58c153acb4e65e1b131c579e573e23d",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:00.816291+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/evaluator/evaluator_env.py",
+      "status": 200,
+      "body_bytes": 5843,
+      "header_bytes": 907,
+      "sha256": "ee93098f381cb4036bb344da780e5e80f2b0520d0868a5eea7bf420985ca6fb3",
+      "git_blob_sha1": "012dfafd04c416eb1cb557052ad5d843c4188006",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:16.409853+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/environment/environment.py",
+      "status": 200,
+      "body_bytes": 14558,
+      "header_bytes": 907,
+      "sha256": "6d2fcc1df22131f35747bfc45acb349ec6239fcb353d6cc3a77e921796090f0e",
+      "git_blob_sha1": "d9d5edae48cafec1a2204ef49e80549e9317ceb6",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:24.294766+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/run.py",
+      "status": 200,
+      "body_bytes": 19339,
+      "header_bytes": 909,
+      "sha256": "3eac0468999ed5fe5f92a8f787d715f150a4077938aa676cc90122cca1bae893",
+      "git_blob_sha1": "6728205cded7f8dec2d175d7c7ad8f87fd35b965",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:24.441925+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/metrics/agent_metrics.py",
+      "status": 200,
+      "body_bytes": 4540,
+      "header_bytes": 904,
+      "sha256": "a757407639046af7c6cf6172714d3b5eedaed3bf7798822c396381f09927f59a",
+      "git_blob_sha1": "c2de717d14fed939daeea836994960899cc488b9",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:18:24.566955+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/domains/telecom/environment.py",
+      "status": 200,
+      "body_bytes": 6447,
+      "header_bytes": 908,
+      "sha256": "b0936a639992a7fd54bd608efa57e5943f709ef2c33a1098c697692268d758e7",
+      "git_blob_sha1": "918768c87bf4414de86890bf39b7a9429197632d",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:19:07.598633+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/data/tau2/results/final/gpt-4.1-2025-04-14_telecom_default_gpt-4.1-2025-04-14_4trials.json",
+      "status": 200,
+      "body_bytes": 37463627,
+      "header_bytes": 913,
+      "sha256": "8e1793f57a9e216514dbce1f93b44b0592d5904f1c5b97ab711906782107a1f2",
+      "git_blob_sha1": "bce33ce98057cb58d22815d328396d41bf9ef1ba",
+      "role": "data"
+    },
+    {
+      "utc": "2026-12-26T18:19:09.397859+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/data/tau2/results/final/claude-3-7-sonnet-20250219_telecom_default_gpt-4.1-2025-04-14_4trials.json",
+      "status": 200,
+      "body_bytes": 41190190,
+      "header_bytes": 919,
+      "sha256": "f49e540896fe91ab8631647f02eb777ef6fed5a6ebec545f43e71d0504e227b2",
+      "git_blob_sha1": "25242a9374cc025c219fbd7b8eec94d48acd8ac5",
+      "role": "data"
+    },
+    {
+      "utc": "2026-12-26T18:19:11.065797+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/data/tau2/results/final/o4-mini-2025-04-16_telecom_default_gpt-4.1-2025-04-14_4trials.json",
+      "status": 200,
+      "body_bytes": 36801670,
+      "header_bytes": 913,
+      "sha256": "1f46a6f296694bdb3ae203e6b379cdada0b8f17b648a4cf90d6343de1f1fb070",
+      "git_blob_sha1": "17d091253fb096b00dfa62a1e8858cdbdae1e007",
+      "role": "data"
+    },
+    {
+      "utc": "2026-12-26T18:20:18.906150+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/f125e68a2cdc6161f11a4c611413ea4a0918edac/src/tau2/run.py",
+      "status": 404,
+      "body_bytes": 14,
+      "header_bytes": 809,
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "role": "unavailable"
+    },
+    {
+      "utc": "2026-12-26T18:20:19.066649+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/evaluator/evaluator_nl_assertions.py",
+      "status": 200,
+      "body_bytes": 4634,
+      "header_bytes": 914,
+      "sha256": "f457467669a9df437af17b14a97c06e9c67214a60ddb5a96e7a6c04974ae2c16",
+      "git_blob_sha1": "590ac7f2577e91fec0c22c37ec67282fa74af671",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:20:19.233962+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/evaluator/evaluator_communicate.py",
+      "status": 200,
+      "body_bytes": 3061,
+      "header_bytes": 908,
+      "sha256": "9b29797302320b8b233348d3ffa399b2e0c4460f1ee88463794152c82c3ed3b4",
+      "git_blob_sha1": "cb09ccf409fd9aabbfcbf3027b657c76988a7b9c",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:20:33.128848+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/src/tau2/orchestrator/orchestrator.py",
+      "status": 200,
+      "body_bytes": 17629,
+      "header_bytes": 909,
+      "sha256": "dad3814127f77c0490bdccc0701076a9f5ee0655cbf7a744ecb92b037522bd17",
+      "git_blob_sha1": "d1ae701123de7ecd35630a9122343fd1104202f9",
+      "role": "reference"
+    },
+    {
+      "utc": "2026-12-26T18:23:41.204164+00:00",
+      "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/37199f36924c8896f5e048360691f8476cd89ba1/data/tau2/domains/telecom/db.toml",
+      "status": 200,
+      "body_bytes": 9628,
+      "header_bytes": 908,
+      "sha256": "562d647ef9d7df8df91eafd8ee76036e707c8f9e32aaedc4a7fde06975aea2c0",
+      "git_blob_sha1": "6c8a639d85896a049a5daf87332107a840a55aac",
+      "role": "data"
+    }
+  ]
+}

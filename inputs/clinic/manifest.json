@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/LICENSE",
+    "size": 1072,
+    "sha256": "d36127515ec7d2fbbe956b88cc5df61615d48a7639214acd5ceb2320d9d6d473",
+    "file": "inputs/clinic/LICENSE"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/record.py",
+    "size": 13106,
+    "sha256": "593b3d9eb10abd7d2c6231c79b54c209ec8d1f4758cec671e2d3d58dc4bd26f4",
+    "file": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/metric.py",
+    "size": 17308,
+    "sha256": "a1b0c94365ceeddcd118a2d097d1235d7e43d154789bc0b790f48f0173a6bb02",
+    "file": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/expected/build_reference.py",
+    "size": 15890,
+    "sha256": "684c685f08419ecee901a53e3d160ce339891e336b2e2f5b66c9037a07d78c92",
+    "file": null
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/expected/reference.json",
+    "size": 232429,
+    "sha256": "aa5bfbdc1796186af943471745e759b88f94c209db173dae48d29620b552b744",
+    "file": "inputs/clinic/reference.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/expected/episodes_of_record.csv.gz",
+    "size": 30242,
+    "sha256": "f2e30ae61d603a9d5c11b4602a09dd48137a4ac98878b3cbfc70a4248b63ad3d",
+    "file": "inputs/clinic/episodes_of_record.csv.gz"
+  }
+]

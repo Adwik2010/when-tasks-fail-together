@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-26T07:10:48.489626+00:00",
+  "hashes": {
+    "LOCK.md": "9a5940a3d231f0b6dd5438cf23d392a26a90c69a458fb26268982830713611bc",
+    "config/locked.json": "c2947befbacfc1b83d250fc86b0d212e21d4dc7307523feb144645dc17908cff",
+    "literature/evidence.md": "cb78373464445a3260026bd3fe9db1d9fa0ba07b3e003132b028d899fc92d248",
+    "literature/related.md": "b4fd733f9451c360db7958376768fc1a3a4a1378d6006ec21a8e33259a143750",
+    "literature/methods.md": "d8eba867ff38f6295bf877f0eccd1a5d8fd0f6e987a4014299a58d2f4afcdfdd",
+    "audit/fixtures.json": "dadd468b49516e14c6e70153dd4097efae5a58cc6afd2569744ff783312a4b01"
+  },
+  "combined": "fe848266368ea482afa8f386c55b93022bba833556b4fdce67e4211a4b207e83"
+}

@@ -1,0 +1,172 @@
+# When tasks fail together in one agent session
+
+**Across repeats of the same system and workload, the fraction of tasks earning full credit had 2.33 times the variance expected from independent task outcomes.** For the strict native-medium sample, the pooled observed component was 0.02376644 and the independent component was 0.01019148. Their difference was **+0.01357497 fraction²** (135.75 percentage points²). Taking square roots of the pooled components gives 15.42 versus 10.10 percentage points of session-to-session dispersion. The system-weighted mean fraction receiving full credit was 67.80%.
+
+**The effect was concentrated.** One workload, `6c4c1d2f`, contributed 66.4% of the weighted excess. Removing it reduced the ratio to 1.58. Opus had a small negative difference. The descriptive workload-resampling range for the ratio was **1.23–3.49**, spanning the stated 1.5 tolerance. The ten workloads form one connected group through task reuse. This design cannot establish how often a new workload would cross that tolerance.
+
+**The operational consequence depends on the target.** The equal-system estimate of sessions in which **strictly fewer than half the tasks earned full credit** was **20.00%**, versus **14.54%** under the exact fitted independent reference. The gap was **+5.46 percentage points**. Exactly half successful counts as meeting the target. There were 23 misses among 102 sessions before weighting. Each of five systems receives one fifth of the weight. Their numbers of sessions differ.
+
+**Decision.** Keep whole-session outcomes and check the actual target. At a 60% floor the gap reversed on the very same sessions, to **−2.31 points** in a post-lock check. The archive measures final verifier credit. It lacks a snapshot of completed work exactly at the deadline. An exploratory omission of both curl variants reduces the 50% shortfall gap to +0.62 points while leaving the variance ratio at 2.305. The data cannot establish a service guarantee or an inflation factor for other workloads.
+
+## External validation and its boundary
+
+On [MAMUBench clinic](https://github.com/safety-research/MAMUBench/tree/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic), the single coordinator's **variance ratio was at least 4.764**. Only morning totals are public. The observations bound the excess between 0.026483 and 0.029288 fraction² without reconstructing private or missing outcomes. The lower endpoint's 95% composition range is [0.01535, 0.03679]. Across four fixed systems, 24 boards, 1,920 mornings and 33,440 urgent requests, 10.16% of mornings fell below half. Every fitted product at the cell means gives between 7.24% and 8.15%. Calendars change across epochs. This comparison includes their contribution.
+
+The same lower ratio for 1,920 team mornings was 1.020 with range [0.844, 1.296]. The calibrated session histogram also scored slightly worse than the binomial on teams. The coordinator pattern does not describe every design. Hiding task labels on AOS itself loses the sign of the contrast.
+
+**A ranking that depends on the target.** In the [matched comparison](FRONTIER.md) of 1,920 simulated mornings per formation, coordinators served 83.22% versus 69.44% for peer teams. Coordinators fell below half less often (195 vs 364) yet served nobody more often (141 vs 29). The paired differences were −8.80 points [−14.01, −3.75] and +5.83 points [+2.08, +10.00], reweighting the twelve scenario pairs. The reversal appears in all four model aggregates yet only five of twelve scenario families separately. Sharp historical ratio ranges were 4.764–7.923 and 1.020–2.992, respectively. These are bounds from hidden task labels. Budgets and retries differ.
+
+**What a publisher can recover.** At half, keeping only the exact mean and variance by condition permits a difference from 354 fewer to 33 more coordinator misses. Keeping the zero count as well narrows it to 346 fewer through two fewer. A [working decoder](INFORMATION.md) reconstructs all 192 histograms using 151 additional bytes once the exact two moments, dimensions and order are supplied. [Figure and exact intervals](figures/paper_recovery.pdf) describe the fixed archive. Allowing arbitrary replacements for all 141 coordinator zeros leaves the historical lower ratio above 2.134. Allowing changes anywhere, exactly 90 of 1,920 can defeat the 1.5 threshold. These are worst cases.
+
+On 960 held-out coordinator mornings the prespecified beta-binomial minus binomial ranked score was **−0.006236** [−0.011139, −0.001128]. Lower is better. Choosing between formations by predicted shortfall gave 86 misses versus 95. Four model-scenario choices account for the difference, −0.94 percentage points [−1.98, 0]. All intervals describe reweighting twelve simulated scenario families. A transfer test with no calibration from the target used both variants of that family exclusively for evaluation.
+
+**Where the gain comes from.** Fifteen of 96 conditions already had a zero in the ten calibration mornings. They accounted for 88.2% of the histogram advantage over the calibrated product bound and 75 of 101 test misses. The other 81 conditions still showed a test-set lower variance ratio of 3.099, yet beta-binomial RPS was 0.00084 worse than binomial. A hurdle forecast retaining just the zero rate and mean had RPS 0.07806, recovering 71% of the aggregate histogram gain over binomial. Allowing every positive-truncated product at that same zero rate and mean reduced the histogram advantage over a hindsight bound to 0.00189. The descriptive range for the signed difference reaches +0.00059.
+
+**An inexpensive alternative for prediction.** A [post hoc beta-binomial](LOCAL_MOMENTS.md) estimated from just the target cell's mean and variance recovered 94.6% of the histogram improvement over binomial on coordinator RPS. The histogram's incremental difference was −0.000620 [−0.001954, +0.000400]. The corresponding team difference was +0.001074. All 14 differing choices arose in histogram risk ties. Six [adversarial changes](REPLACEMENT_SCORES.md) out of 960 coordinator test counts suffice to overturn the small incremental histogram win with the forecasts fixed. This narrows the practical recommendation to historical auditing.
+
+**The choice has a cost.** The 9 fewer misses came with 245 fewer joint successes, 13,616 versus 13,861 out of 16,720. Eight of nine arose on Sonnet. In 256 overlapping re-splits beta-binomial improved the pooled coordinator forecast score every time, saved missed mornings in 225, and delivered fewer requests in every split. These analyses are exploratory. No real operator price, service level or scheduling intervention was observed. See the [decision analysis](SPLIT_TRADE.md) and [zero-history analysis](ZERO_COUNTS.md).
+
+**Timing and grade checks.** The [source audit](literature/clinic_validity.md) finds 41 Opus longer-timeout retries and Sonnet-based development screening. Without both systems the lower variance ratio is 5.109 and the decision advantage is one miss. Independent epoch vectors would give a nominal 95% lower variance ratio limit above 2.51 for the same full coordinator design. Grouping consecutive epochs into independent blocks of five gives only 0.48. Epoch independence is unverified, and these limits are exploratory.
+
+An exploratory certificate lets any fixed independent product see all test outcomes. At the same calibration means, its RPS must be at least 0.08481 to five-decimal reporting precision. The session histogram scored 0.074755. Freeing the mean places the best achievable product score between 0.074874 and 0.075182, bracketing the histogram advantage at 0.000118–0.000427. That small gap can change sign relative to the bound under one omission. The unrestricted proof uses the unrounded numbers.
+
+A separate [τ²-Bench telecom](https://github.com/sierra-research/tau2-bench/tree/37199f36924c8896f5e048360691f8476cd89ba1/data/tau2/results/final) check found a 1.623 component ratio in 856 interactions. It fell to 1.321 with one check per side and 1.000 on six service-and-bill tasks. These are components of one request. They do not establish between-customer dependence.
+
+See the [replication protocol](EXTERNAL_LOCK.md), [forecast design](FORECAST_DESIGN.md), [evidence guide](VALIDATION.md), and [integrated paper](Manuscript.pdf). The remaining results document the original AOS analysis.
+
+## Evidence and scope
+
+This is a retrospective secondary analysis of executions released by Zhu, Zhang, Hu, Su and Wang for [AOS-Bench, arXiv v2](https://arxiv.org/abs/2610.33178v2). It uses [trajectories v2](https://huggingface.co/datasets/AOS-Bench/AOS-Bench-Trajectories-v2/tree/cc35ed6f5e637c165568e5ecdffae2c8458f047d), the [framework snapshot](https://github.com/AOS-Bench/AOS-Bench/tree/d82c1d44c903b895b45b9f96a1358664f453c69a) and [workload definitions](https://github.com/AOS-Bench/AOS-Bench-Task/tree/4ca28c04172c51018f59dc220f7826a251f5071e). No new benchmark sessions were run. The [evidence review](literature/evidence.md) covers the authors’ [later research snapshot](https://aos-bench.github.io/assets/paper.pdf) separately. Variance ratios and fixed-column shuffles have direct precedents, including [Arita et al.](https://doi.org/10.1111/j.1466-8238.2011.00662.x). AOS-Bench already reports intake collapse, instability and grading conflicts. The measurement here asks how much verified workload dispersion remains after fixing task frequencies within each recorded condition.
+
+The [internal historical lock](LOCK.md) predates scoring. The release has 1,774 retained trials. Of 146 native medium sessions, 102 entered 34 system-by-workload cells with three comparable executions each. They cover all ten named medium workloads, 29 distinct eligible task-ID and instruction-hash variants, 297 cell columns and 891 binary observations. Each workload began with ten slots. Seven to ten remained after the paper’s exclusions. The five systems are fixed model–harness pairs. Claude Code served Opus 5, GLM-5.3 and DeepSeek-V4-Pro, Kimi Code served Kimi-K3, and Codex served GPT-5.6-sol.
+
+| System | Cells | Runs | Task outcomes | Mean full credit | Δ (fraction²) | Ratio | Misses | Matched risk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+[[SYSTEMS]]
+
+Four of five system estimates were positive. At the cell level 14 were positive, five negative and 15 zero to numerical tolerance. Six cells had constant task columns throughout, so their ratios are undefined. Of 297 columns, 212 were constant. Only 20 cells had at least two variable columns and only 14 could change their number of misses under column shuffling. The near-zero Opus result could reflect high margins, limited variation, trade-offs or cancellation. It cannot establish independence.
+
+![Completion distributions and within-cell variance by system](figures/01_completion.png)
+
+[Figure 1, vector PDF](figures/01_completion.pdf) · [Count distributions with observed counts and denominators](tables/distributions.csv) · [System results](tables/systems.csv)
+
+## What the comparison measures
+
+For each cell let Y be the repeats-by-eligible-slots matrix. An entry equals one only for verifier reward exactly 1 under the scoring rule. Let S be the row mean. Compute A = sample variance of S and B = sum of column sample variances divided by n², both with divisor R−1. The excess Δ = A−B also equals twice the sum of pairwise sample covariances divided by n². Complementing every success into a failure leaves the covariances unchanged. The sign is the net association across pairs. A fixed budget and conflicting outputs can create negative contributions.
+
+Each eligible workload has equal weight inside its system. Pool A and B with those weights before dividing. The squared dispersion comparison is distinct from the probability distribution of a single row. For the latter we multiplied the Bernoulli probability polynomials using the observed rate in each task column. Under independent uniform permutations, one row has exactly that Poisson-binomial count distribution. Its variance in fractions is (R−1)B/R. The expected **sample variance across shuffled rows** is B because rows draw without replacement within columns. The distinction matters at R = 3.
+
+**Which variance matters?** The 2.33 ratio holds the system and workload fixed before averaging. A single session drawn from the entire weighted mix also varies because some conditions have higher mean success. Adding their between-cell variance of 0.030675 to 2A/3 and 2B/3 gives a separate [mixture comparison](tables/session_mixture.json) of 0.046519 versus 0.037469, ratio **1.24**. This post-lock check answers a different operational question. The stated tolerance applies to the original within-condition comparison.
+
+### Conditional comparison
+
+Of 10,000 independent within-cell column shuffles, zero had pooled Δ at least as large as observed. With the plus-one correction both upper and absolute two-sided Monte Carlo values are **1/10,001 = 0.000100**. The shuffle mean was −0.00002709 and its SD 0.00192480, close to the analytic 0.00193110. Its central 95% spanned −0.003350 to +0.004205 fraction². The shortfall contrast gave upper **3/10,001** and absolute **4/10,001**. These are conditional reference comparisons. The test requires independent uniform label assignment across columns and cells given the margins. Zero pooled covariance alone would not imply that symmetry.
+
+There are 687 overlapping execution pairs among the 102 sessions, including 40 within cells. Restricting shuffles within each cell to the same job and UTC start date left 16 cells where variance could change and 12 where misses could change. The blocked shuffle mean Δ was +0.003033, upper value 1/10,001. The corresponding mean shortfall gap was +1.88 points, leaving +3.57 points above that center, with upper value 146/10,001. Calendar dates are coarse proxies. The [cell diagnostics](tables/cells.csv) are unadjusted and exploratory.
+
+**The global shuffle result depends on independent cells.** In a [post-lock stress test](DIAGNOSTICS.md), each cell kept exactly its prescribed shuffle distribution. Synchronizing which cells had extreme shuffles raised the upper area for pooled Δ to **5.76%**. Thus the small conditional Monte Carlo value does not establish a finding at the 5% level if between-cell dependence is unrestricted. This construction illustrates a possible dependence structure. It does not estimate actual service dependence.
+
+![All primary cell effects and pooled conditional reference](figures/02_excess.png)
+
+[Figure 2, vector PDF](figures/02_excess.pdf) · [Permutation draws](draws/primary_permutations.csv) · [Overlap audit](audit/concurrent_executions.csv)
+
+### Workload composition and practical magnitude
+
+A joint resample of workload IDs carried every cell’s observed repeats and columns together, reweighting workloads inside each fixed system. Across 10,000 draws the 2.5th–97.5th percentiles were **+0.002192 to +0.030467** for Δ, **1.228 to 3.493** for the ratio and **+0.75 to +11.85 points** for the shortfall gap. These describe sensitivity to the observed workload mix. Forty-three of 45 medium workload pairs share a task variant. The graph is connected, precluding a separate component bootstrap. No broad interval for new tasks, systems or workloads is available.
+
+Leaving one workload out gave Δ from +0.005251 to +0.016007 and ratios from 1.58 to 2.55. Leaving one system out gave Δ from +0.01103 to +0.01719. On the influential workload, DeepSeek earned full credit on 7, 7 and 0 of nine slots. GPT earned 4, 8 and 3. Opus earned 8 each time. Without this workload the shortfall gap falls to +2.86 points. Only `18642b6c` and `6c4c1d2f` pass the strict gate for every system. Their high common-support estimate is fragile.
+
+The observed ratio exceeds 1.25, 1.5, 1.75 and 2.0. A 1.5 ratio means 22.47% inflation in standard deviation. It is a user-specified tolerance. A−1.5B was +0.008479, with a descriptive bootstrap range of −0.002622 to +0.024103. The independence shuffle does not test this practical threshold.
+
+[Bootstrap summary](tables/bootstrap_summary.csv) · [Leave-outs](tables/leave_out.csv) · [Workload estimates](tables/workloads.csv) · [Contributions](tables/contributions.csv) · [Thresholds](tables/tolerance.csv)
+
+## Contrary evidence and secondary analyses
+
+The strict frame omits an entire cell for unresolved verifier evidence, incompatible service configuration, incomplete memory samples or uncertain overrun timing. This can select less stressed sessions. The expanded frame permits the paper’s retained replacements and route variation, and estimates memory timing from sample indices. Its 47 complete cells still show a positive difference. The same strict rows with continuous rewards give Δ = +0.013273 and ratio 2.323. Five partial successes among 891 observations explain why the endpoint change is small. The [scoring audit](AUDIT.md) details which results reproduce the original means.
+
+| Analysis | Cells | Outcomes | Δ (fraction²) | Ratio | Shortfall gap (pp) |
+|---|---:|---:|---:|---:|---:|
+[[SENSITIVITY]]
+
+**Memory uncertainty.** Six more fixed-configuration medium cells had gaps in recorded samples or uncertain overrun timing. In an exploratory bound, every subset of the 37 recorded successes in the six flagged runs could lose credit. Over that entire 40-cell support the possible ratio is 2.02–3.44 and the shortfall gap +2.89 to +7.80 points. Those are [bounds on this particular scoring ambiguity](tables/clock_envelope.csv). They leave unobserved system faults and workload sampling unresolved.
+
+**Heavy stress test.** The strict result uses 13 of 25 cells. The nominal reconstruction matches two of five published native heavy means to rounding. Unresolved timing and individual repair choices preclude full reproduction of the heavy results. The expanded nominal reconstruction has greater variance but **fewer** misses than its reference, 52.00% against 54.24%. The strict subset gives the opposite shortfall sign. The 25-cell family restriction removes 55 of 395 cell columns, or 165 task outcomes. Selecting the first stable slot per family avoids counting several related scores together. Its artifact could still have been produced by a sibling. Twenty-two medium variants recur in heavy, and resource time and composition differ. The thirty-task result has only one workload. These comparisons cannot identify an effect of scale.
+
+**Isolated capability.** On 114 columns in 32 cells with a matching public instruction hash and three isolated trials of identical configuration and task checksum, the fitted shortfall estimate moves from 0.00% using isolated margins to 7.86% using stream margins. Observed incidence is 9.61%, an additional 1.75 points. The zero arises from the few observed isolated repeats. A bridge allowing published task IDs without standalone hashes covers 274 columns in 34 cells with consistent isolated triplets. It gives **0.49% → 12.44% → 18.33%**. The shift in the fitted margins is +11.95 points and the residual gap is +5.89 points. Each comparison uses exactly the same slots on both sides.
+
+The historical pooling over 297 columns gives 0.49% → 14.54% → 20.00%. It needs an ID-only bridge on 171 columns and mixes isolated configuration digests on 23, including 20 that mix task checksums. The homogeneous comparisons above were added after this review finding. Neither a catalog match nor the individual resource opportunity establishes a causal concurrency effect. [Isolated comparison audit](DIAGNOSTICS.md) · [Per-column flags](tables/primary_columns.csv)
+
+**Intake.** Among 891 eligible outcomes, 157 tasks had no claim by the cutoff, 71 were claimed and unfinished, 21 were reported failed and 642 were reported complete. Of the last group, 89 lacked full credit. Nine tasks never claimed by cutoff still received full credit. For claims by cutoff on all 1,020 released tasks as planned, Δ was +0.026367 and the ratio 4.68. The initial calculation used the 891 credit-eligible tasks alone, giving Δ +0.022078 and ratio 3.95. Both are in [the intake reconstruction](tables/order_claims.csv). Across 102 runs the within-cell centered correlation of full-credit fraction with claim coverage was 0.819, and with half-time coverage 0.763. All released slots enter coverage. The strict overrun indicator is constant by design. Its centered correlation with reconstructed full-credit fractions in expanded medium and heavy was +0.20 and −0.27, respectively. These associations could reflect common constraints, scoring or differences in work attempted. They do not establish intake as the cause.
+
+![Shortfall, heavy sensitivity, paired policy changes and intake](figures/03_operations.png)
+
+[Figure 3, vector PDF](figures/03_operations.pdf) · [Frame results](tables/summary.csv) · [Mechanism checks](tables/mechanism.csv) · [All repeat pairs](tables/intake_pairs.csv)
+
+### What intake and the delivery floor change
+
+The findings below are **post-lock diagnostics** on the same medium data. The specified 50% floor has the largest positive gap among attainable thresholds. It takes four full credits out of seven or eight eligible tasks, or five out of nine or ten, to meet it. At 60%, incidence is 31.50% versus 33.81%, and the gap is negative for all five systems. The change in whether **five of nine** counts as enough explains 93.7% of the reversal. Such outcomes have 1.67% observed weight versus 8.94% fitted. At 75%, the gap is −4.62 points. For instance DeepSeek on `6c4c1d2f` recorded 7, 7 and 0 full credits out of nine. It missed half in one of three sessions, below its fitted 42.94% expectation, despite the largest positive variance difference.
+
+**Task composition matters.** Removing one exact variant at a time everywhere gives ratios 2.017–2.454 and half-target gaps +2.80 to +8.13 points. Four of 29 omissions reverse the exploratory 60% gap. All nine unclaimed full credits occurred on two curl variants. Removing those variants throughout leaves 786 outcomes, ratio 2.305 and 23.83% misses versus 23.21% fitted. Removing slots changes the denominator and the integer delivery cutoff. It does not show a grading error. [Composition and cutoff checks](DIAGNOSTICS.md) · [Omissions](tables/composition.csv)
+
+Of 297 task columns, 210 were always claimed by cutoff, 68 sometimes and 19 never. Pairs with two sometimes-claimed columns contributed +0.008618 fraction² and pairs with one always and one sometimes claimed contributed +0.005122. Pairs of always-claimed columns contributed −0.000165 on net. Remaining pairs contributed zero. These are terms of the same sum. Net cancellation cannot establish independence.
+
+When each task’s shuffles also preserve its observed claim status by repeat, expected variance rises to 0.017376. The ratio drops to **1.37** and the shortfall gap to **+3.19 points**. Preserving reported completion instead gives 1.10 and +0.98 points. Both restrictions use outcomes from inside the session. They describe how much alignment survives stricter comparisons and cannot identify mediation.
+
+![Threshold sensitivity and claim-preserving reference](figures/04_boundaries.png)
+
+[Supplemental Figure 4, vector PDF](figures/04_boundaries.pdf) · [All thresholds](tables/delivery_floors.csv) · [Pair contributions](tables/intake_pair_components.csv) · [Exact reference calculations](DIAGNOSTICS.md)
+
+### Exploratory policy comparisons
+
+Changes are GLM-5.3 policy minus native on the same named workloads under the nominal memory reconstruction. Mean refers to binary full credit. Miss change is a change in incidence. Gap change subtracts the change expected from the task margins. Negative excess variance changes can coexist with worse delivery.
+
+| Tier | Policy | Paired workloads | Mean change (pp) | Δ change (fraction²) | Miss change (pp) | Gap change (pp) |
+|---|---|---:|---:|---:|---:|---:|
+[[POLICIES]]
+
+For example, medium serial dispatch reduced Δ while increasing misses by 33.33 points. Medium fixed concurrency two increased mean full credit by 2.63 points and reduced Δ by 0.00356. Its paired workload-resampling ranges include zero for both changes. None of these small comparisons identifies a preferred deployment policy. Heavy guidance has only three comparable workloads. Burst changes arrival times, and ten-hour serial is excluded from all pairs.
+
+[Paired effects and descriptive percentiles](tables/policies.csv) · [Workload pairs](tables/paired_workloads.csv) · [Independent numerical replay](audit/replay.json) · [Claim ledger](CLAIMS.csv) · [Reproduction](RESTART.md)
+
+
+## What can an evaluator reconstruct from published totals?
+
+The [full research draft](Manuscript.pdf) adds exploratory checks to the original audit. Both use the same records and preserve the primary specification.
+
+**Policy rankings.** For the eight GLM medium workloads with comparable strict triplets under both native and fixed concurrency two, the native system missed half in 8 of 24 sessions. Fixed two missed in 5 of 24. The difference is −12.5 percentage points. Keeping every task success count and each conflicting output pair's pattern, feasible reallocations can also produce a **+12.5-point disadvantage** for fixed two. Serial results on seven matched workloads differ. All allowed arrangements yield more misses under serial, with a minimum increase of 28.57 points. The strict comparisons have narrower support than the preceding nominal policy table.
+
+**Lost session labels.** With the task counts fixed, compatible half-target miss rates span 7.94% to 23.83%. Keeping shared-output patterns narrows the endpoints to 7.94% and 21.67%. Giving the reader the exact sum of squared full-credit counts for each cell recovers 33 of 34 complete count histograms from the task totals. On DeepSeek workload `080f10d5`, observed counts 6, 6, 3 and a hypothetical 4, 7, 4 survive both constraints. Their shortfall rates are one third and two thirds. For three repeats, releasing the three sorted counts directly avoids this ambiguity. See the [attainable distributions](ALIGNMENT.md), [policy bounds](tables/policy_bounds.csv) and [constructive witnesses](audit/alignment_witnesses.jsonl).
+
+**Predicting an omitted repeat.** Using only two training rows, the empirical count distribution had lower average Brier loss at half than the task product, 0.17333 versus 0.20826. Ranked probability scores for the whole distribution nearly tied at 0.10763 versus 0.10775. When we scored only the last start with both earlier executions finished and omitted the leading workload, just one of 19 rows had a different shortfall probability. [Forecast specifications, controls and contrary evidence](PREDICTION.md). Retaining the counts is warranted even where a predictor using them is imprecise.
+
+
+**How much can dependence across workloads change the comparison?** Allow arbitrary dependence across cells, keeping the specified randomization law inside each one. The largest probability of reaching the recorded pooled variance is 13.56% under separate column shuffles. Six pairs of varying columns can conflict. Only one assignment in 729 under the global independent shuffle respects all such pairs. Moving each pair together brings the worst upper area to **2.06% (5/243)** for variance but **11.11% (1/9)** for misses. After removing the leading workload the variance maximum becomes 15.68%. These [post-lock sensitivity checks](ROBUSTNESS.md) depend on the within-cell law. The two maxima are computed separately. Neither is a probability of future failure.
+
+**Which policy looks better?** The task product puts fixed two 0.57 points behind native. The conflict-preserving product puts it 0.98 points behind. The same 24 sessions per arm give a recorded 12.50-point advantage. On four workloads shared by all four policies, the task product and records both favor fixed two. Requiring an on-time report alongside full credit changes the eight-workload recorded contrast to a 4.17-point disadvantage. [Matched comparisons](tables/policy_decision.csv) include both endpoints and every omission. No scheduling recommendation follows.
+
+**Prediction is a separate problem.** With identical add-one smoothing of task probabilities, the difference in half-target Brier loss between the two estimators shrinks from −0.03493 to −0.00509. Both full-distribution ranked scores worsen. Requiring the two training executions to have ended leaves 23 final repeats and an unsmoothed difference of −0.03763. The near tie of −0.00045 also requires omitting the most influential workload. [All checks](SMOOTHING.md).
+
+**A practical reporting alternative.** With three repeats per condition, exact per-task frequencies recover 14 of 34 native medium histograms. The within-condition mean and sample SD rounded to whole percentage points recover 30 of 34, and settle all three strict half-target policy directions. Adding one bit about the median guarantees full recovery for up to 12 binary tasks. [Decoder, limits, exhaustive counts and evidence](REPORTING.md).
+
+ 
+## Two reporting boundaries
+
+A final exploratory inspection on 26 December 2026 used every interval in the [policy curves](tables/summary_policy_floors.csv). Fixed two had fewer misses at half but more over (7/9, 8/9]. At 80% its miss count was 22/24 against 20/24 under native. The recorded reversal does not require a product model. This example was selected after viewing the full curves. The original half target is unchanged.
+
+The **median** indicator guarantees recovery through 12 tasks. A one-bit index choosing among triples with the same rounded fields works through 13. At 14 and 15 direct counterexamples rule out every one-bit rule. A collision in exact moments covers all sizes from 16 up. The AOS reconstruction appendix gives the witnesses, a range comparator and workload omissions. [Independent arithmetic and sensitivity checks](tables/precision.json) were added after internal readers identified these distinctions.
+
+## How much depends on the information and the instructions?
+
+The four-model comparison uses **ordinary peer teams**. In the assembled-facts condition, the coordinator missed half service just 10 fewer times per 960 mornings. Given two moments plus the number of zero mornings, either order remains possible (−82 to +51). With scattered facts the difference is −159 per 960, and the moments alone rule out a tie. Bounding each joint count by its separate deadline count along with both joint moments resolves both signs. [Exact bounds and alternatives](NESTED.md)
+
+[Replaying the benchmark reference](REFERENCE_AUDIT.md) established that at least 53 of 192 conditions permit alternative histograms with identical printed summary fields, including uncertainty intervals, even when exact moments and zero counts agree. Thirteen permit a different half-miss count. These feasible alternatives do not change the actual records, which the authors supply as well. All alternatives differ on at least one unrounded interval endpoint.
+
+[Three revised team protocols](INSTRUCTIONS.md) have a smaller common panel of **480 mornings each**, with two models and ten epochs. Each had fewer recorded misses than either ordinary team or coordinator at every positive threshold. For S3 the two moments alone certify at least 12 fewer misses than the coordinator at every target. This guarantees 0.025 higher historical mean utility for any common nondecreasing utility of fraction served normalized from zero to one. On Sonnet alone S3 missed full service **148 times against 127**. Certified strict dominance survives 5,641 of 10,000 scenario reweightings. There is no uniform claim across cost, scenario weights or models. These tests followed inspection of the records. The original AOS and held-out comparisons remain unchanged.
+
+
+
+## Calendar and cost challenges
+
+The [calendar comparison](CALENDARS.md) allows every task probability to change across simulated mornings. On a 20-request board Opus earned 20 then zero while Sonnet earned zero then 20 on the same epoch pair. A second reversal survives dropping both models. Under independent outcomes within a morning and common ordering of expected service across models within boards, even allowing arbitrary inter-morning dependence, the union bound for any such reversal at size 20 or larger is 0.000393. A separate one-corruption check gives 0.00650 for the second record-disjoint reversal at size 16. These exploratory calculations do not exclude model-specific responses to calendars.
+
+Calibrated beta-binomial choices on the held-out clinic panel avoided nine half-target misses while producing 15 additional zero mornings and 245 fewer deliveries. In 195 of 225 alternative splits with fewer half misses, there were more zeros. Requests exposed to below-half mornings favor the team on assembled boards even though the number of such mornings favors the coordinator. An actual independent forecast chosen with hindsight can beat the histogram in three of twelve whole-pair omissions. See [the new checks](CALENDARS.md). They followed data inspection and reuse the same records.

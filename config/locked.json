@@ -1,0 +1,101 @@
+{
+  "hf": "cc35ed6f5e637c165568e5ecdffae2c8458f047d",
+  "repo": "d82c1d44c903b895b45b9f96a1358664f453c69a",
+  "tasks": "4ca28c04172c51018f59dc220f7826a251f5071e",
+  "seed": 261033178,
+  "fixture_seed": 1267,
+  "B": 10000,
+  "excluded": [
+    "tb3-biped-contact-dynamics",
+    "skillsbench-python-scala-translation",
+    "tb3-vllm-deepseek-streaming",
+    "tb3-hof-topology-interpenetration",
+    "tb2-sam-cell-seg",
+    "tb3-telecom-entity-resolution",
+    "tb3-interleaved-vigenere",
+    "skillsbench-energy-market-pricing",
+    "skillsbench-energy-ac-optimal-power-flow",
+    "skillsbench-video-filler-word-remover",
+    "wildclawbench-04_Search_Retrieval_task_2_conflicting_handling"
+  ],
+  "conflict": [
+    "terminalworld-tw_528959",
+    "terminalworld-tw_593620",
+    "onebrc-onebrc-400m"
+  ],
+  "arms": [
+    "cc",
+    "glm",
+    "deepseek",
+    "kimi",
+    "codex"
+  ],
+  "practical": [
+    1.25,
+    1.5,
+    1.75,
+    2.0
+  ],
+  "minimum_R": 3,
+  "minimum_n": 2,
+  "system_floor": 3,
+  "workload_floor": 6,
+  "alpha": 0.05,
+  "medium": {
+    "cc": [
+      81.5,
+      79.7
+    ],
+    "glm": [
+      74.9,
+      53.9
+    ],
+    "deepseek": [
+      79.5,
+      54.4
+    ],
+    "kimi": [
+      74.3,
+      68.1
+    ],
+    "codex": [
+      85.3,
+      70.9
+    ]
+  },
+  "heavy": {
+    "cc": [
+      75.5,
+      62.5
+    ],
+    "glm": [
+      60.1,
+      44.4
+    ],
+    "deepseek": [
+      58.1,
+      35.4
+    ],
+    "kimi": [
+      65.3,
+      46.0
+    ],
+    "codex": [
+      71,
+      52.9
+    ]
+  },
+  "policies": {
+    "medium": {
+      "guidance": 60.2,
+      "fixed-k2": 56.6,
+      "serial": 39.5
+    },
+    "heavy": {
+      "guidance": 39.2,
+      "fixed-k2": 42.8,
+      "serial": 28.6,
+      "burst": 29.9
+    }
+  }
+}

@@ -1,0 +1,9 @@
+* -text
+*.py text eol=lf
+*.toml text eol=lf
+*.png binary
+*.gz binary
+*.bin binary
+*.npz binary
+inputs/** linguist-vendored
+reference/** linguist-generated

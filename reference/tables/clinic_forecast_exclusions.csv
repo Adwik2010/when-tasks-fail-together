@@ -1,0 +1,4 @@
+model,formation,scenario,epoch,mode,reason
+gpt-5.6-sol,team,clozapine_infection_split,8,both,retained_plan_extra
+gpt-5.6-sol,team,clozapine_infection_split,11,both,retained_plan_extra
+gpt-5.6-sol,team,clozapine_infection_split,19,both,retained_plan_extra

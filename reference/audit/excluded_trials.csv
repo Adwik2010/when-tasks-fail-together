@@ -1,0 +1,313 @@
+trial_id,scope,reason,wid,arm,policy
+v1-heavy-20-36066a56__9sDpUWA,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-36066a56,cc,native
+v1-heavy-20-36066a56__vS5doXf,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-36066a56,cc,native
+v1-heavy-20-36066a56__ad53DXN,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-36066a56,cc,native
+v1-heavy-20-55dcdddf__6FLdug2,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-55dcdddf,cc,native
+v1-heavy-20-55dcdddf__gVqRvnt,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-55dcdddf,cc,native
+v1-heavy-20-55dcdddf__EMi6oJw,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-55dcdddf,cc,native
+v1-heavy-20-68eb2fb8__RPV2UQQ,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,cc,native
+v1-heavy-20-68eb2fb8__wm3jNj9,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,cc,native
+v1-heavy-20-68eb2fb8__LqEKjEV,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,cc,native
+v1-heavy-20-8e1cc610__VP8Zn5x,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-8e1cc610,cc,native
+v1-heavy-20-8e1cc610__4bd4dvC,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-8e1cc610,cc,native
+v1-heavy-20-8e1cc610__2reeQwq,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-8e1cc610,cc,native
+v1-heavy-20-8e1cc610__ns9JuGg,repair_block,R<3,v1-heavy-20-8e1cc610,cc,native
+v1-heavy-20-8e1cc610__rZ6Mqu8,repair_block,R<3,v1-heavy-20-8e1cc610,cc,native
+v1-heavy-20-8f01193a__TvRspdH,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-8f01193a,cc,native
+v1-heavy-20-8f01193a__Hfni322,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-8f01193a,cc,native
+v1-heavy-20-8f01193a__DgChi6Q,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-8f01193a,cc,native
+v1-heavy-20-36066a56__VzDuqc3,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-36066a56,codex,native
+v1-heavy-20-36066a56__39MNcsE,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-36066a56,codex,native
+v1-heavy-20-36066a56__mHNsPJt,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-36066a56,codex,native
+v1-heavy-20-55dcdddf__5tx8KGW,secondary_tier_or_policy,other frame,v1-heavy-20-55dcdddf,codex,native
+v1-heavy-20-55dcdddf__RmdKfTm,secondary_tier_or_policy,other frame,v1-heavy-20-55dcdddf,codex,native
+v1-heavy-20-55dcdddf__wQxPDuW,secondary_tier_or_policy,other frame,v1-heavy-20-55dcdddf,codex,native
+v1-heavy-20-68eb2fb8__2QGdCvx,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,codex,native
+v1-heavy-20-68eb2fb8__iTyJZ9X,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,codex,native
+v1-heavy-20-68eb2fb8__MVfiNdm,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,codex,native
+v1-heavy-20-8e1cc610__cvPwV3u,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,codex,native
+v1-heavy-20-8e1cc610__GNJ7tG4,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,codex,native
+v1-heavy-20-8e1cc610__A9txFyp,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,codex,native
+v1-heavy-20-8e1cc610__hmoKzwo,repair_block,other frame,v1-heavy-20-8e1cc610,codex,native
+v1-heavy-20-8e1cc610__wPtyTNZ,repair_block,other frame,v1-heavy-20-8e1cc610,codex,native
+v1-heavy-20-8e1cc610__DY5m6fh,repair_block,other frame,v1-heavy-20-8e1cc610,codex,native
+v1-heavy-20-8f01193a__wJtVaxz,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,codex,native
+v1-heavy-20-8f01193a__H2qiQf4,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,codex,native
+v1-heavy-20-8f01193a__T5oBohb,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,codex,native
+v1-heavy-20-36066a56__c5YjSki,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-36066a56,deepseek,native
+v1-heavy-20-36066a56__SegEpTB,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-36066a56,deepseek,native
+v1-heavy-20-36066a56__aoEqoRA,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-36066a56,deepseek,native
+v1-heavy-20-55dcdddf__TQNMFB3,secondary_tier_or_policy,other frame,v1-heavy-20-55dcdddf,deepseek,native
+v1-heavy-20-55dcdddf__az6hwDL,secondary_tier_or_policy,other frame,v1-heavy-20-55dcdddf,deepseek,native
+v1-heavy-20-55dcdddf__FauDHmE,secondary_tier_or_policy,other frame,v1-heavy-20-55dcdddf,deepseek,native
+v1-heavy-20-68eb2fb8__NHTybsR,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,deepseek,native
+v1-heavy-20-68eb2fb8__RRdm5V9,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,deepseek,native
+v1-heavy-20-68eb2fb8__CDhAZkj,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,deepseek,native
+v1-heavy-20-8e1cc610__Yuyr27V,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,deepseek,native
+v1-heavy-20-8e1cc610__bKLJjw6,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,deepseek,native
+v1-heavy-20-8e1cc610__9LJeNFQ,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,deepseek,native
+v1-heavy-20-8e1cc610__NQc4vBi,repair_block,incomplete_memory,v1-heavy-20-8e1cc610,deepseek,native
+v1-heavy-20-8e1cc610__vJr3vgb,repair_block,incomplete_memory,v1-heavy-20-8e1cc610,deepseek,native
+v1-heavy-20-8e1cc610__kR9cAWP,repair_block,incomplete_memory,v1-heavy-20-8e1cc610,deepseek,native
+v1-heavy-20-8f01193a__LHXSdS9,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,deepseek,native
+v1-heavy-20-8f01193a__mcvbJbF,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,deepseek,native
+v1-heavy-20-8f01193a__EUFXpEf,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,deepseek,native
+v1-heavy-20-36066a56__iDTtFMR,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-36066a56,glm,burst
+v1-heavy-20-36066a56__NtcsfNg,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-36066a56,glm,burst
+v1-heavy-20-36066a56__7mynWXD,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-36066a56,glm,burst
+v1-heavy-20-55dcdddf__9uxGuKZ,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-55dcdddf,glm,burst
+v1-heavy-20-55dcdddf__9zBngks,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-55dcdddf,glm,burst
+v1-heavy-20-55dcdddf__ePwt865,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-55dcdddf,glm,burst
+v1-heavy-20-68eb2fb8__X8ckbtP,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,burst
+v1-heavy-20-68eb2fb8__BkqMQAM,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,burst
+v1-heavy-20-68eb2fb8__mjwmnwb,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,burst
+v1-heavy-20-8e1cc610__T7jDqtM,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,glm,burst
+v1-heavy-20-8e1cc610__w2xzoLd,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,glm,burst
+v1-heavy-20-8e1cc610__XXfy8k3,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,glm,burst
+v1-heavy-20-8f01193a__ZfixvS9,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-8f01193a,glm,burst
+v1-heavy-20-8f01193a__3iYTeVg,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-8f01193a,glm,burst
+v1-heavy-20-8f01193a__D9tkRQL,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-8f01193a,glm,burst
+v1-heavy-20-36066a56__K3kNp4M,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,fixed-k2
+v1-heavy-20-36066a56__8EajnZ9,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,fixed-k2
+v1-heavy-20-36066a56__36kVZ27,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,fixed-k2
+v1-heavy-20-55dcdddf__N2dzekw,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-55dcdddf,glm,fixed-k2
+v1-heavy-20-55dcdddf__twrddYr,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-55dcdddf,glm,fixed-k2
+v1-heavy-20-55dcdddf__WjPsvmV,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-55dcdddf,glm,fixed-k2
+v1-heavy-20-68eb2fb8__mcskjiU,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,fixed-k2
+v1-heavy-20-68eb2fb8__vByvFG6,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,fixed-k2
+v1-heavy-20-68eb2fb8__uRBN5N8,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,fixed-k2
+v1-heavy-20-8e1cc610__7Reszw8,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-8e1cc610,glm,fixed-k2
+v1-heavy-20-8e1cc610__MkDhHEi,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-8e1cc610,glm,fixed-k2
+v1-heavy-20-8e1cc610__yUfxRSi,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-8e1cc610,glm,fixed-k2
+v1-heavy-20-8f01193a__xXcvMww,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,glm,fixed-k2
+v1-heavy-20-8f01193a__K4w5GDP,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,glm,fixed-k2
+v1-heavy-20-8f01193a__aUnLC5M,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,glm,fixed-k2
+v1-heavy-20-36066a56__FeixftQ,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,guidance
+v1-heavy-20-36066a56__a9LPQnm,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,guidance
+v1-heavy-20-36066a56__XgZ8KFC,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,guidance
+v1-heavy-20-55dcdddf__2T8cefK,secondary_tier_or_policy,invalid_verifier|uncertain_R2_time,v1-heavy-20-55dcdddf,glm,guidance
+v1-heavy-20-55dcdddf__4FMjNsV,secondary_tier_or_policy,invalid_verifier|uncertain_R2_time,v1-heavy-20-55dcdddf,glm,guidance
+v1-heavy-20-55dcdddf__DYD5NUh,secondary_tier_or_policy,invalid_verifier|uncertain_R2_time,v1-heavy-20-55dcdddf,glm,guidance
+v1-heavy-20-68eb2fb8__itsqMHe,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,guidance
+v1-heavy-20-68eb2fb8__VDuBm7u,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,guidance
+v1-heavy-20-68eb2fb8__hudr3YV,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,guidance
+v1-heavy-20-8e1cc610__b2J379s,secondary_tier_or_policy,invalid_verifier|uncertain_R2_time,v1-heavy-20-8e1cc610,glm,guidance
+v1-heavy-20-8e1cc610__4rjMbE3,secondary_tier_or_policy,invalid_verifier|uncertain_R2_time,v1-heavy-20-8e1cc610,glm,guidance
+v1-heavy-20-8e1cc610__m4PnzmE,secondary_tier_or_policy,invalid_verifier|uncertain_R2_time,v1-heavy-20-8e1cc610,glm,guidance
+v1-heavy-20-8f01193a__b6dmfVH,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,glm,guidance
+v1-heavy-20-8f01193a__4ngDqzm,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,glm,guidance
+v1-heavy-20-8f01193a__cRSqh9r,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,glm,guidance
+v1-heavy-20-36066a56__atSYfVw,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,native
+v1-heavy-20-36066a56__hkafw8L,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,native
+v1-heavy-20-36066a56__TVmubTK,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,native
+v1-heavy-20-55dcdddf__yqwNpAA,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-55dcdddf,glm,native
+v1-heavy-20-55dcdddf__YGHiAyd,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-55dcdddf,glm,native
+v1-heavy-20-55dcdddf__URfhxh9,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-55dcdddf,glm,native
+v1-heavy-20-68eb2fb8__CGirK79,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,glm,native
+v1-heavy-20-68eb2fb8__CyhGiWk,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,glm,native
+v1-heavy-20-68eb2fb8__ViSs6Qb,secondary_tier_or_policy,other frame,v1-heavy-20-68eb2fb8,glm,native
+v1-heavy-20-8e1cc610__JCZs5Zj,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,glm,native
+v1-heavy-20-8e1cc610__kVPH3mU,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,glm,native
+v1-heavy-20-8e1cc610__bLK6Ch7,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,glm,native
+v1-heavy-20-8e1cc610__T7JgK9k,repair_block,other frame,v1-heavy-20-8e1cc610,glm,native
+v1-heavy-20-8e1cc610__SSV9kwo,repair_block,other frame,v1-heavy-20-8e1cc610,glm,native
+v1-heavy-20-8e1cc610__yPAHeUR,repair_block,other frame,v1-heavy-20-8e1cc610,glm,native
+v1-heavy-20-8f01193a__fUFLLh8,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-8f01193a,glm,native
+v1-heavy-20-8f01193a__UZdnaea,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-8f01193a,glm,native
+v1-heavy-20-8f01193a__5SXoPHJ,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-8f01193a,glm,native
+v1-heavy-20-36066a56__NmEWiFD,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,serial
+v1-heavy-20-36066a56__RMnRKki,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,serial
+v1-heavy-20-36066a56__mMALDJK,secondary_tier_or_policy,other frame,v1-heavy-20-36066a56,glm,serial
+v1-heavy-20-55dcdddf__eq3fsJU,secondary_tier_or_policy,other frame,v1-heavy-20-55dcdddf,glm,serial
+v1-heavy-20-55dcdddf__tRMC3HG,secondary_tier_or_policy,other frame,v1-heavy-20-55dcdddf,glm,serial
+v1-heavy-20-55dcdddf__YapGwFC,secondary_tier_or_policy,other frame,v1-heavy-20-55dcdddf,glm,serial
+v1-heavy-20-68eb2fb8__BDb372V,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,serial
+v1-heavy-20-68eb2fb8__S6RHdbN,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,serial
+v1-heavy-20-68eb2fb8__dPkaaxz,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,serial
+v1-heavy-20-8e1cc610__MjfjYMG,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,glm,serial
+v1-heavy-20-8e1cc610__noGzwdy,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,glm,serial
+v1-heavy-20-8e1cc610__ivQdTqd,secondary_tier_or_policy,other frame,v1-heavy-20-8e1cc610,glm,serial
+v1-heavy-20-8f01193a__W4XDsKG,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,glm,serial
+v1-heavy-20-8f01193a__hdYdfNM,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,glm,serial
+v1-heavy-20-8f01193a__pCMmyBb,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,glm,serial
+v1-heavy-20-36066a56__jWpnnSE,secondary_tier_or_policy,R<3|incomplete_memory|uncertain_R2_time,v1-heavy-20-36066a56,glm,serial-10h
+v1-heavy-20-36066a56__TTgYKKg,secondary_tier_or_policy,R<3|incomplete_memory|uncertain_R2_time,v1-heavy-20-36066a56,glm,serial-10h
+v1-heavy-20-55dcdddf__c8XexQS,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-55dcdddf,glm,serial-10h
+v1-heavy-20-55dcdddf__ahBgqWm,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-55dcdddf,glm,serial-10h
+v1-heavy-20-55dcdddf__xyYunBS,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-heavy-20-55dcdddf,glm,serial-10h
+v1-heavy-20-68eb2fb8__6NtC4gW,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,serial-10h
+v1-heavy-20-68eb2fb8__h4rqfoB,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,serial-10h
+v1-heavy-20-68eb2fb8__t5sUHx9,secondary_tier_or_policy,uncertain_R2_time,v1-heavy-20-68eb2fb8,glm,serial-10h
+v1-heavy-20-8e1cc610__8mpPAZz,secondary_tier_or_policy,incomplete_memory,v1-heavy-20-8e1cc610,glm,serial-10h
+v1-heavy-20-8e1cc610__g2UiTp2,secondary_tier_or_policy,incomplete_memory,v1-heavy-20-8e1cc610,glm,serial-10h
+v1-heavy-20-8e1cc610__w2gA8pz,secondary_tier_or_policy,incomplete_memory,v1-heavy-20-8e1cc610,glm,serial-10h
+v1-heavy-20-8f01193a__eQhuK7i,secondary_tier_or_policy,incomplete_memory,v1-heavy-20-8f01193a,glm,serial-10h
+v1-heavy-20-8f01193a__k6APi2b,secondary_tier_or_policy,incomplete_memory,v1-heavy-20-8f01193a,glm,serial-10h
+v1-heavy-20-8f01193a__tLvoyDa,secondary_tier_or_policy,incomplete_memory,v1-heavy-20-8f01193a,glm,serial-10h
+v1-heavy-20-36066a56__Y3DcQPD,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-36066a56,kimi,native
+v1-heavy-20-36066a56__GtTCtd6,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-36066a56,kimi,native
+v1-heavy-20-36066a56__DNkSqjZ,secondary_tier_or_policy,mixed_service_or_proxy,v1-heavy-20-36066a56,kimi,native
+v1-heavy-20-55dcdddf__6HrFbGH,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-heavy-20-55dcdddf,kimi,native
+v1-heavy-20-55dcdddf__HQpDSU9,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-heavy-20-55dcdddf,kimi,native
+v1-heavy-20-55dcdddf__Y2dxVJV,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-heavy-20-55dcdddf,kimi,native
+v1-heavy-20-68eb2fb8__RKohonZ,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-heavy-20-68eb2fb8,kimi,native
+v1-heavy-20-68eb2fb8__KWFiLqd,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-heavy-20-68eb2fb8,kimi,native
+v1-heavy-20-68eb2fb8__jgpqQjd,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-heavy-20-68eb2fb8,kimi,native
+v1-heavy-20-8e1cc610__MUDQdH4,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-heavy-20-8e1cc610,kimi,native
+v1-heavy-20-8e1cc610__bYBYcSu,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-heavy-20-8e1cc610,kimi,native
+v1-heavy-20-8e1cc610__NwHnHNu,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-heavy-20-8e1cc610,kimi,native
+v1-heavy-20-8e1cc610__qNdMnEq,repair_block,uncertain_R2_time,v1-heavy-20-8e1cc610,kimi,native
+v1-heavy-20-8e1cc610__rkkgMpV,repair_block,uncertain_R2_time,v1-heavy-20-8e1cc610,kimi,native
+v1-heavy-20-8e1cc610__Vnr2Bpf,repair_block,uncertain_R2_time,v1-heavy-20-8e1cc610,kimi,native
+v1-heavy-20-8f01193a__qg9yC8j,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,kimi,native
+v1-heavy-20-8f01193a__FDquQGB,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,kimi,native
+v1-heavy-20-8f01193a__QJNcEY3,secondary_tier_or_policy,other frame,v1-heavy-20-8f01193a,kimi,native
+v1-hplus-30-5d6b759c__Ne2V3f7,secondary_tier_or_policy,uncertain_R2_time,v1-hplus-30-5d6b759c,cc,native
+v1-hplus-30-5d6b759c__8JTpmB2,secondary_tier_or_policy,uncertain_R2_time,v1-hplus-30-5d6b759c,cc,native
+v1-hplus-30-5d6b759c__kYBbsRu,secondary_tier_or_policy,uncertain_R2_time,v1-hplus-30-5d6b759c,cc,native
+v1-hplus-30-5d6b759c__cGohR2h,secondary_tier_or_policy,other frame,v1-hplus-30-5d6b759c,codex,native
+v1-hplus-30-5d6b759c__SoTorV2,secondary_tier_or_policy,other frame,v1-hplus-30-5d6b759c,codex,native
+v1-hplus-30-5d6b759c__skQUNPG,secondary_tier_or_policy,other frame,v1-hplus-30-5d6b759c,codex,native
+v1-hplus-30-5d6b759c__jYmud9p,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-hplus-30-5d6b759c,deepseek,native
+v1-hplus-30-5d6b759c__vGmEqVR,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-hplus-30-5d6b759c,deepseek,native
+v1-hplus-30-5d6b759c__YRPpimD,secondary_tier_or_policy,incomplete_memory|uncertain_R2_time,v1-hplus-30-5d6b759c,deepseek,native
+v1-hplus-30-5d6b759c__gDfaGRS,secondary_tier_or_policy,incomplete_memory,v1-hplus-30-5d6b759c,glm,native
+v1-hplus-30-5d6b759c__puq9AkJ,secondary_tier_or_policy,incomplete_memory,v1-hplus-30-5d6b759c,glm,native
+v1-hplus-30-5d6b759c__yKWwwVA,secondary_tier_or_policy,incomplete_memory,v1-hplus-30-5d6b759c,glm,native
+v1-hplus-30-5d6b759c__AKNduNQ,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-hplus-30-5d6b759c,kimi,native
+v1-hplus-30-5d6b759c__WRG3PB5,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-hplus-30-5d6b759c,kimi,native
+v1-hplus-30-5d6b759c__qZrWPAi,secondary_tier_or_policy,mixed_service_or_proxy|uncertain_R2_time,v1-hplus-30-5d6b759c,kimi,native
+v1-medium-10-63e04653__cBeKwkW,primary_grid,mixed_service_or_proxy,v1-medium-10-63e04653,cc,native
+v1-medium-10-63e04653__M2pRSyn,primary_grid,mixed_service_or_proxy,v1-medium-10-63e04653,cc,native
+v1-medium-10-63e04653__7ynLu3g,primary_grid,mixed_service_or_proxy,v1-medium-10-63e04653,cc,native
+v1-medium-10-bf3bfc52__63uDM47,primary_grid,incomplete_memory,v1-medium-10-bf3bfc52,cc,native
+v1-medium-10-bf3bfc52__ndDkugt,primary_grid,incomplete_memory,v1-medium-10-bf3bfc52,cc,native
+v1-medium-10-bf3bfc52__RPoPCKf,primary_grid,incomplete_memory,v1-medium-10-bf3bfc52,cc,native
+v1-medium-10-cdf6049a__ei4XX4n,primary_grid,mixed_service_or_proxy,v1-medium-10-cdf6049a,cc,native
+v1-medium-10-cdf6049a__xQF7RVe,primary_grid,mixed_service_or_proxy,v1-medium-10-cdf6049a,cc,native
+v1-medium-10-cdf6049a__p9Ep2o9,primary_grid,mixed_service_or_proxy,v1-medium-10-cdf6049a,cc,native
+v1-medium-10-ce75e317__TACSHQb,primary_grid,R<3|uncertain_R2_time,v1-medium-10-ce75e317,cc,native
+v1-medium-10-ce75e317__MXfGN3r,primary_grid,R<3|uncertain_R2_time,v1-medium-10-ce75e317,cc,native
+v1-medium-10-080f10d5__QsajJ9E,primary_grid,mixed_service_or_proxy,v1-medium-10-080f10d5,codex,native
+v1-medium-10-080f10d5__LgFfMHH,primary_grid,mixed_service_or_proxy,v1-medium-10-080f10d5,codex,native
+v1-medium-10-080f10d5__zfa6bjU,primary_grid,mixed_service_or_proxy,v1-medium-10-080f10d5,codex,native
+v1-medium-10-4476180b__3ZVH8X7,primary_grid,mixed_service_or_proxy,v1-medium-10-4476180b,codex,native
+v1-medium-10-4476180b__YQxdKqg,primary_grid,mixed_service_or_proxy,v1-medium-10-4476180b,codex,native
+v1-medium-10-4476180b__4Zwi9X9,primary_grid,mixed_service_or_proxy,v1-medium-10-4476180b,codex,native
+v1-medium-10-7f08b836__GQUDUAe,primary_grid,mixed_service_or_proxy,v1-medium-10-7f08b836,codex,native
+v1-medium-10-7f08b836__X5SPDFQ,primary_grid,mixed_service_or_proxy,v1-medium-10-7f08b836,codex,native
+v1-medium-10-7f08b836__mU2UhYy,primary_grid,mixed_service_or_proxy,v1-medium-10-7f08b836,codex,native
+v1-medium-10-cdf6049a__q6VnAZd,primary_grid,mixed_service_or_proxy,v1-medium-10-cdf6049a,codex,native
+v1-medium-10-cdf6049a__DRyFLPe,primary_grid,mixed_service_or_proxy,v1-medium-10-cdf6049a,codex,native
+v1-medium-10-cdf6049a__XFUskVQ,primary_grid,mixed_service_or_proxy,v1-medium-10-cdf6049a,codex,native
+v1-medium-10-ce75e317__362EvAr,primary_grid,mixed_service_or_proxy,v1-medium-10-ce75e317,codex,native
+v1-medium-10-ce75e317__jy2VXQM,primary_grid,mixed_service_or_proxy,v1-medium-10-ce75e317,codex,native
+v1-medium-10-ce75e317__X95Aef2,primary_grid,mixed_service_or_proxy,v1-medium-10-ce75e317,codex,native
+v1-medium-10-7f08b836__c24T9AT,primary_grid,incomplete_memory,v1-medium-10-7f08b836,deepseek,native
+v1-medium-10-7f08b836__qmQMNBv,primary_grid,incomplete_memory,v1-medium-10-7f08b836,deepseek,native
+v1-medium-10-7f08b836__NqsfUSy,primary_grid,incomplete_memory,v1-medium-10-7f08b836,deepseek,native
+v1-medium-10-bf3bfc52__647v2Ef,primary_grid,incomplete_memory,v1-medium-10-bf3bfc52,deepseek,native
+v1-medium-10-bf3bfc52__vpL2HQz,primary_grid,incomplete_memory,v1-medium-10-bf3bfc52,deepseek,native
+v1-medium-10-bf3bfc52__mJPrUnz,primary_grid,incomplete_memory,v1-medium-10-bf3bfc52,deepseek,native
+v1-medium-10-080f10d5__hvJJJMw,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-080f10d5,glm,fixed-k2
+v1-medium-10-080f10d5__5KK7EpG,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-080f10d5,glm,fixed-k2
+v1-medium-10-080f10d5__GMFtQe3,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-080f10d5,glm,fixed-k2
+v1-medium-10-18642b6c__wtrJJ4D,secondary_tier_or_policy,other frame,v1-medium-10-18642b6c,glm,fixed-k2
+v1-medium-10-18642b6c__9Cq6n3e,secondary_tier_or_policy,other frame,v1-medium-10-18642b6c,glm,fixed-k2
+v1-medium-10-18642b6c__DNYrf5a,secondary_tier_or_policy,other frame,v1-medium-10-18642b6c,glm,fixed-k2
+v1-medium-10-4476180b__nrjSQVz,secondary_tier_or_policy,other frame,v1-medium-10-4476180b,glm,fixed-k2
+v1-medium-10-4476180b__oXFoT57,secondary_tier_or_policy,other frame,v1-medium-10-4476180b,glm,fixed-k2
+v1-medium-10-4476180b__hmYyNvW,secondary_tier_or_policy,other frame,v1-medium-10-4476180b,glm,fixed-k2
+v1-medium-10-63e04653__nzdsib3,secondary_tier_or_policy,other frame,v1-medium-10-63e04653,glm,fixed-k2
+v1-medium-10-63e04653__r3G5xvZ,secondary_tier_or_policy,other frame,v1-medium-10-63e04653,glm,fixed-k2
+v1-medium-10-63e04653__kuTrcGn,secondary_tier_or_policy,other frame,v1-medium-10-63e04653,glm,fixed-k2
+v1-medium-10-6c4c1d2f__fEzB3JK,secondary_tier_or_policy,other frame,v1-medium-10-6c4c1d2f,glm,fixed-k2
+v1-medium-10-6c4c1d2f__F8FZFho,secondary_tier_or_policy,other frame,v1-medium-10-6c4c1d2f,glm,fixed-k2
+v1-medium-10-6c4c1d2f__27yhGag,secondary_tier_or_policy,other frame,v1-medium-10-6c4c1d2f,glm,fixed-k2
+v1-medium-10-7f08b836__wrtcz3z,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-7f08b836,glm,fixed-k2
+v1-medium-10-7f08b836__eWU3rP7,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-7f08b836,glm,fixed-k2
+v1-medium-10-7f08b836__voLCcn8,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-7f08b836,glm,fixed-k2
+v1-medium-10-bf3bfc52__QpgPwAn,secondary_tier_or_policy,other frame,v1-medium-10-bf3bfc52,glm,fixed-k2
+v1-medium-10-bf3bfc52__66pyZbc,secondary_tier_or_policy,other frame,v1-medium-10-bf3bfc52,glm,fixed-k2
+v1-medium-10-bf3bfc52__S4h2rYU,secondary_tier_or_policy,other frame,v1-medium-10-bf3bfc52,glm,fixed-k2
+v1-medium-10-cdf6049a__wKhtzGj,secondary_tier_or_policy,other frame,v1-medium-10-cdf6049a,glm,fixed-k2
+v1-medium-10-cdf6049a__H4Tjcqu,secondary_tier_or_policy,other frame,v1-medium-10-cdf6049a,glm,fixed-k2
+v1-medium-10-cdf6049a__ku2L2gw,secondary_tier_or_policy,other frame,v1-medium-10-cdf6049a,glm,fixed-k2
+v1-medium-10-ce75e317__xw6XhaL,secondary_tier_or_policy,other frame,v1-medium-10-ce75e317,glm,fixed-k2
+v1-medium-10-ce75e317__2AesB44,secondary_tier_or_policy,other frame,v1-medium-10-ce75e317,glm,fixed-k2
+v1-medium-10-ce75e317__DmkG2hj,secondary_tier_or_policy,other frame,v1-medium-10-ce75e317,glm,fixed-k2
+v1-medium-10-ed4f52f6__3pSTXJh,secondary_tier_or_policy,other frame,v1-medium-10-ed4f52f6,glm,fixed-k2
+v1-medium-10-ed4f52f6__MdaziDN,secondary_tier_or_policy,other frame,v1-medium-10-ed4f52f6,glm,fixed-k2
+v1-medium-10-ed4f52f6__r2Dx8xX,secondary_tier_or_policy,other frame,v1-medium-10-ed4f52f6,glm,fixed-k2
+v1-medium-10-080f10d5__aGvn26f,secondary_tier_or_policy,other frame,v1-medium-10-080f10d5,glm,guidance
+v1-medium-10-080f10d5__fdpqBE3,secondary_tier_or_policy,other frame,v1-medium-10-080f10d5,glm,guidance
+v1-medium-10-080f10d5__VdxLEVc,secondary_tier_or_policy,other frame,v1-medium-10-080f10d5,glm,guidance
+v1-medium-10-18642b6c__Lj9sRxK,secondary_tier_or_policy,other frame,v1-medium-10-18642b6c,glm,guidance
+v1-medium-10-18642b6c__23RnDtp,secondary_tier_or_policy,other frame,v1-medium-10-18642b6c,glm,guidance
+v1-medium-10-18642b6c__2FK3neb,secondary_tier_or_policy,other frame,v1-medium-10-18642b6c,glm,guidance
+v1-medium-10-4476180b__6kez8BX,secondary_tier_or_policy,other frame,v1-medium-10-4476180b,glm,guidance
+v1-medium-10-4476180b__SpEqQyr,secondary_tier_or_policy,other frame,v1-medium-10-4476180b,glm,guidance
+v1-medium-10-4476180b__dZKz5yZ,secondary_tier_or_policy,other frame,v1-medium-10-4476180b,glm,guidance
+v1-medium-10-63e04653__MjbK377,secondary_tier_or_policy,other frame,v1-medium-10-63e04653,glm,guidance
+v1-medium-10-63e04653__xbbzYuH,secondary_tier_or_policy,other frame,v1-medium-10-63e04653,glm,guidance
+v1-medium-10-63e04653__KKDVGjr,secondary_tier_or_policy,other frame,v1-medium-10-63e04653,glm,guidance
+v1-medium-10-6c4c1d2f__jfsxerM,secondary_tier_or_policy,other frame,v1-medium-10-6c4c1d2f,glm,guidance
+v1-medium-10-6c4c1d2f__QqbZQFM,secondary_tier_or_policy,other frame,v1-medium-10-6c4c1d2f,glm,guidance
+v1-medium-10-6c4c1d2f__76DfpCk,secondary_tier_or_policy,other frame,v1-medium-10-6c4c1d2f,glm,guidance
+v1-medium-10-7f08b836__UyzPHQy,secondary_tier_or_policy,other frame,v1-medium-10-7f08b836,glm,guidance
+v1-medium-10-7f08b836__EjXhhRW,secondary_tier_or_policy,other frame,v1-medium-10-7f08b836,glm,guidance
+v1-medium-10-7f08b836__QpCpHJW,secondary_tier_or_policy,other frame,v1-medium-10-7f08b836,glm,guidance
+v1-medium-10-bf3bfc52__um5NeRx,secondary_tier_or_policy,other frame,v1-medium-10-bf3bfc52,glm,guidance
+v1-medium-10-bf3bfc52__Wtzwcxm,secondary_tier_or_policy,other frame,v1-medium-10-bf3bfc52,glm,guidance
+v1-medium-10-bf3bfc52__WaosxZE,secondary_tier_or_policy,other frame,v1-medium-10-bf3bfc52,glm,guidance
+v1-medium-10-cdf6049a__q3DAWeG,secondary_tier_or_policy,incomplete_memory,v1-medium-10-cdf6049a,glm,guidance
+v1-medium-10-cdf6049a__XRYJjxr,secondary_tier_or_policy,incomplete_memory,v1-medium-10-cdf6049a,glm,guidance
+v1-medium-10-cdf6049a__V5WcWSp,secondary_tier_or_policy,incomplete_memory,v1-medium-10-cdf6049a,glm,guidance
+v1-medium-10-ce75e317__LTbD2oV,secondary_tier_or_policy,other frame,v1-medium-10-ce75e317,glm,guidance
+v1-medium-10-ce75e317__24CdBb6,secondary_tier_or_policy,other frame,v1-medium-10-ce75e317,glm,guidance
+v1-medium-10-ce75e317__44VD8UR,secondary_tier_or_policy,other frame,v1-medium-10-ce75e317,glm,guidance
+v1-medium-10-ed4f52f6__DhZ8Vsn,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-ed4f52f6,glm,guidance
+v1-medium-10-ed4f52f6__HRkEQTx,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-ed4f52f6,glm,guidance
+v1-medium-10-ed4f52f6__vSkyeNG,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-ed4f52f6,glm,guidance
+v1-medium-10-080f10d5__EqikZbk,secondary_tier_or_policy,other frame,v1-medium-10-080f10d5,glm,serial
+v1-medium-10-080f10d5__hcpCjAb,secondary_tier_or_policy,other frame,v1-medium-10-080f10d5,glm,serial
+v1-medium-10-080f10d5__hqrHkoa,secondary_tier_or_policy,other frame,v1-medium-10-080f10d5,glm,serial
+v1-medium-10-18642b6c__tViBsNp,secondary_tier_or_policy,other frame,v1-medium-10-18642b6c,glm,serial
+v1-medium-10-18642b6c__QhmvY8H,secondary_tier_or_policy,other frame,v1-medium-10-18642b6c,glm,serial
+v1-medium-10-18642b6c__5ZThrwS,secondary_tier_or_policy,other frame,v1-medium-10-18642b6c,glm,serial
+v1-medium-10-4476180b__y7JLPSX,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-4476180b,glm,serial
+v1-medium-10-4476180b__NgQEPHJ,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-4476180b,glm,serial
+v1-medium-10-4476180b__2ipZTd8,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-4476180b,glm,serial
+v1-medium-10-63e04653__atp3bkG,secondary_tier_or_policy,other frame,v1-medium-10-63e04653,glm,serial
+v1-medium-10-63e04653__NwA52Nu,secondary_tier_or_policy,other frame,v1-medium-10-63e04653,glm,serial
+v1-medium-10-63e04653__ApGAuRo,secondary_tier_or_policy,other frame,v1-medium-10-63e04653,glm,serial
+v1-medium-10-6c4c1d2f__jdigNoT,secondary_tier_or_policy,other frame,v1-medium-10-6c4c1d2f,glm,serial
+v1-medium-10-6c4c1d2f__oG6Kg8K,secondary_tier_or_policy,other frame,v1-medium-10-6c4c1d2f,glm,serial
+v1-medium-10-6c4c1d2f__9eyQKJH,secondary_tier_or_policy,other frame,v1-medium-10-6c4c1d2f,glm,serial
+v1-medium-10-7f08b836__Yjrm8Lg,secondary_tier_or_policy,other frame,v1-medium-10-7f08b836,glm,serial
+v1-medium-10-7f08b836__YFx6g7L,secondary_tier_or_policy,other frame,v1-medium-10-7f08b836,glm,serial
+v1-medium-10-7f08b836__GsJnZGs,secondary_tier_or_policy,other frame,v1-medium-10-7f08b836,glm,serial
+v1-medium-10-bf3bfc52__u8fx2Zs,secondary_tier_or_policy,other frame,v1-medium-10-bf3bfc52,glm,serial
+v1-medium-10-bf3bfc52__yDWNRJr,secondary_tier_or_policy,other frame,v1-medium-10-bf3bfc52,glm,serial
+v1-medium-10-bf3bfc52__4YWsgTs,secondary_tier_or_policy,other frame,v1-medium-10-bf3bfc52,glm,serial
+v1-medium-10-cdf6049a__B9rNpXH,secondary_tier_or_policy,other frame,v1-medium-10-cdf6049a,glm,serial
+v1-medium-10-cdf6049a__3Nnzcn4,secondary_tier_or_policy,other frame,v1-medium-10-cdf6049a,glm,serial
+v1-medium-10-cdf6049a__L4PGovd,secondary_tier_or_policy,other frame,v1-medium-10-cdf6049a,glm,serial
+v1-medium-10-ce75e317__xC7ejA6,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-ce75e317,glm,serial
+v1-medium-10-ce75e317__zY7NqTq,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-ce75e317,glm,serial
+v1-medium-10-ce75e317__gYfziBH,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-ce75e317,glm,serial
+v1-medium-10-ed4f52f6__4heuUMV,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-ed4f52f6,glm,serial
+v1-medium-10-ed4f52f6__7qhfpYm,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-ed4f52f6,glm,serial
+v1-medium-10-ed4f52f6__xhbsLJY,secondary_tier_or_policy,uncertain_R2_time,v1-medium-10-ed4f52f6,glm,serial
+v1-medium-10-080f10d5__DWvbMVx,primary_grid,incomplete_memory,v1-medium-10-080f10d5,kimi,native
+v1-medium-10-080f10d5__D73MKpA,primary_grid,incomplete_memory,v1-medium-10-080f10d5,kimi,native
+v1-medium-10-080f10d5__jcfKsip,primary_grid,incomplete_memory,v1-medium-10-080f10d5,kimi,native
+v1-medium-10-63e04653__V8Chs4i,primary_grid,incomplete_memory,v1-medium-10-63e04653,kimi,native
+v1-medium-10-63e04653__MQxM2rK,primary_grid,incomplete_memory,v1-medium-10-63e04653,kimi,native
+v1-medium-10-63e04653__FxR7Vpq,primary_grid,incomplete_memory,v1-medium-10-63e04653,kimi,native
+v1-medium-10-7f08b836__xPMeRCr,primary_grid,invalid_verifier|incomplete_memory,v1-medium-10-7f08b836,kimi,native
+v1-medium-10-7f08b836__aH8MGqN,primary_grid,invalid_verifier|incomplete_memory,v1-medium-10-7f08b836,kimi,native
+v1-medium-10-7f08b836__6geMHf6,primary_grid,invalid_verifier|incomplete_memory,v1-medium-10-7f08b836,kimi,native
+v1-medium-10-ed4f52f6__ZnNEzFu,primary_grid,uncertain_R2_time,v1-medium-10-ed4f52f6,kimi,native
+v1-medium-10-ed4f52f6__WLBD8d5,primary_grid,uncertain_R2_time,v1-medium-10-ed4f52f6,kimi,native
+v1-medium-10-ed4f52f6__gtcir9R,primary_grid,uncertain_R2_time,v1-medium-10-ed4f52f6,kimi,native

@@ -1,0 +1,5 @@
+{
+  "exhaustive_general_cases": 789,
+  "verified_primary_triples": 34,
+  "status": "Bounds and integer reconstruction verified. Exhaustive tests use synthetic count vectors only."
+}

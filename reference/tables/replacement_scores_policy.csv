@@ -1,0 +1,4 @@
+method,tolerance,cells,coordinator_choices,team_choices,ties,mornings,requests,misses,delivered,changed_vs_tolerant,changed_vs_beta,beta_misses_saved,beta_requests_lost,equal_loss_price
+binomial,1e-12,96,78,18,3,960,16720,95,13861,0,23,9,245,27.22222222222222
+binomial,0,96,76,20,0,960,16720,95,13864,2,21,9,248,27.555555555555557
+beta_binomial,1e-12,96,59,37,0,960,16720,86,13616,23,0,0,0,

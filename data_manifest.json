@@ -1,0 +1,57 @@
+{
+  "revisions": {
+    "trajectories": "cc35ed6f5e637c165568e5ecdffae2c8458f047d",
+    "framework": "d82c1d44c903b895b45b9f96a1358664f453c69a",
+    "task_repository": "4ca28c04172c51018f59dc220f7826a251f5071e",
+    "arxiv": "2610.33178v2",
+    "website": "d9e71fa40af05e327c61a0920dae9d4a5482e10b"
+  },
+  "checked_utc": "2026-12-26",
+  "trials": 1774,
+  "stream": 414,
+  "individual": 1360,
+  "license": "MIT per dataset card. Framework MIT. Task contents retain upstream terms. See AOS-Bench-Task/SOURCES.md. No prompts redistributed.",
+  "source_files": "inputs/source_files.csv",
+  "n_success": 8831,
+  "selected_bytes": 229616276,
+  "offline": {
+    "individual.csv": {
+      "length": 8344,
+      "sha256": "ac144fbf81cac8156f0a441858c8d6c151d9997bbde06ef3263afadb584ef89e"
+    },
+    "manifest.jsonl": {
+      "length": 536376,
+      "sha256": "ca5106b862f4643792fea04c748cdb027818313a7774a106c4e9ba00116d7d86"
+    },
+    "memory.jsonl.gz": {
+      "length": 5544514,
+      "sha256": "2a0ad6094d433456ee8d835462a965f3ef78d8fc16180d73c72056862d8bba95"
+    },
+    "NOTICE.txt": {
+      "length": 1078,
+      "sha256": "702ebd6eb28ea635f08f500848d7b1a528d921486e7df2cc0bddbe431f926ae4"
+    },
+    "records.jsonl.gz": {
+      "length": 771414,
+      "sha256": "ed2e5e4b9d7031d94356c80d1a3780490746f1a36bcf73135c2190f4a2ad1961"
+    },
+    "source_files.csv": {
+      "length": 3641283,
+      "sha256": "2c9e07bb78ee580a5b8f8a4b796cc651ba90fd4c7108e643263c4f6f9a7d0e41"
+    },
+    "tasks.csv": {
+      "length": 52111,
+      "sha256": "730ab1e7efb161c6f81fb4f8a821c14a68689201ee01f662fd1361a5c1c019a0"
+    },
+    "zero_screen.csv": {
+      "length": 631180,
+      "sha256": "3c61790ee83270b8663028542e294907dbc172145885f2f2cf9c586213f33af1"
+    }
+  },
+  "source_checks": "literature/source_checks.csv",
+  "acquisition_bytes_including_pilots_and_logged_retries": 253058500,
+  "measurement_scope": "HTTP bodies saved or counted by the local acquisition tools, including repeated probes. Excludes HTTP overhead, managed research tool traffic and local Python environment setup.",
+  "failed_responses": {
+    "429": 42
+  }
+}

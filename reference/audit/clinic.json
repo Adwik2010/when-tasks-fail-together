@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "census": 6428,
+    "reference_cells": 600,
+    "pooled_means": 75,
+    "anchors": 20
+  },
+  "diagnostics": [
+    {
+      "formation": "coordinator",
+      "homogeneous_mean": -0.0002851812444921392,
+      "lower": 0.026482866867406092,
+      "draws": 10000,
+      "mc_p": 9.999000099990002e-05,
+      "bonferroni": 0.009599040095990401,
+      "bonferroni_extreme": 5.498501464737701e-45,
+      "extreme_cell_count": 40
+    },
+    {
+      "formation": "team",
+      "homogeneous_mean": -0.0005248939881305658,
+      "lower": 0.0002466115288062157,
+      "draws": 10000,
+      "mc_p": 0.050994900509949,
+      "bonferroni": 0.009599040095990401,
+      "bonferroni_extreme": 8.022141431354288e-20,
+      "extreme_cell_count": 6
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+information,from_exclusive,to_inclusive,fewer_misses
+recorded,0,4/15,team
+recorded,4/15,1,coordinator
+moments,0,1/16,team
+moments,1/16,1/2,unresolved
+moments,1/2,1,coordinator
+with_zero,0,1/6,team
+with_zero,1/6,7/16,unresolved
+with_zero,7/16,11/25,coordinator
+with_zero,11/25,5/11,unresolved
+with_zero,5/11,1,coordinator

@@ -1,0 +1,10 @@
+slot,arm,wid,recorded,constructed
+compilebench-curl-ssl-arm64-static-heavy,deepseek,v1-medium-10-080f10d5,111,111
+terminalworld-tw_528959,deepseek,v1-medium-10-080f10d5,001,001
+tb2-make-mips-interpreter,deepseek,v1-medium-10-080f10d5,000,000
+pareval-46_sparse_la_spmm,deepseek,v1-medium-10-080f10d5,111,111
+tb2-winning-avg-corewars,deepseek,v1-medium-10-080f10d5,010,010
+skillsbench-seismic-phase-picking,deepseek,v1-medium-10-080f10d5,100,010
+terminalworld-tw_593620,deepseek,v1-medium-10-080f10d5,110,110
+tb2-tune-mjcf,deepseek,v1-medium-10-080f10d5,110,011
+compileagent-botan-3-5-0,deepseek,v1-medium-10-080f10d5,110,110

@@ -1,0 +1,3 @@
+slot,instruction_sha256,full
+compilebench-curl-ssl-arm64-static,e95ddb6a29f8925e0e1b50a88b9faae365a872c0b2dc5bf8b18f8a5e055f4715,4
+compilebench-curl-ssl-arm64-static-heavy,ecb1cb2d8ba97c9cf033fa91c90733edfc5dd47a3085ccdc3e2ea1e57d9f7a3f,5

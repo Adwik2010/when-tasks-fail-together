@@ -1,0 +1,31 @@
+set,model,formation,mitigation,instrument,source,plan_extra,status,episodes
+corpus_of_record,claude-opus-5,coordinator,none,hero,original_keep,0,primary,480
+corpus_of_record,claude-opus-5,team,none,standard,rerun_replace,0,team comparator,158
+corpus_of_record,claude-opus-5,team,none,standard,standard_replace,0,team comparator,322
+corpus_of_record,claude-sonnet-5,coordinator,none,hero,original_keep,0,primary,480
+corpus_of_record,claude-sonnet-5,team,none,standard,rerun_replace,0,team comparator,478
+corpus_of_record,claude-sonnet-5,team,none,standard,standard_replace,0,team comparator,2
+corpus_of_record,gpt-5.6-sol,coordinator,none,hero,original_keep,0,primary,480
+corpus_of_record,gpt-5.6-sol,team,none,standard,rerun_completion,1,team comparator,3
+corpus_of_record,gpt-5.6-sol,team,none,standard,rerun_replace,0,team comparator,466
+corpus_of_record,gpt-5.6-sol,team,none,standard,standard_replace,0,team comparator,11
+corpus_of_record,gpt-5.6-terra,coordinator,none,hero,original_keep,0,primary,480
+corpus_of_record,gpt-5.6-terra,team,none,standard,rerun_replace,0,team comparator,466
+corpus_of_record,gpt-5.6-terra,team,none,standard,standard_replace,0,team comparator,14
+corpus_of_record,qwen3.8-max,coordinator,none,hero,coord_completion,0,irregular Qwen epochs,125
+corpus_of_record,qwen3.8-max,coordinator,none,hero,coord_low_replace,0,irregular Qwen epochs,191
+corpus_of_record,qwen3.8-max,team,none,standard,rerun_completion,0,irregular Qwen epochs,175
+corpus_of_record,qwen3.8-max,team,none,standard,rerun_replace,0,irregular Qwen epochs,38
+corpus_of_record,qwen3.8-max,team,none,standard,standard_replace,0,irregular Qwen epochs,19
+mitigations_e1_10,claude-opus-5,team,s1,standard,all24,0,outside main corpus,240
+mitigations_e1_10,claude-opus-5,team,s2,standard,all24,0,outside main corpus,240
+mitigations_e1_10,claude-opus-5,team,s3,standard,all24,0,outside main corpus,240
+mitigations_e1_10,claude-sonnet-5,team,s1,standard,all24,0,outside main corpus,240
+mitigations_e1_10,claude-sonnet-5,team,s2,standard,all24,0,outside main corpus,240
+mitigations_e1_10,claude-sonnet-5,team,s3,standard,all24,0,outside main corpus,240
+silent_e1_5,claude-opus-5,team_silent,none,standard,all24_e5,0,outside main corpus,120
+silent_e1_5,claude-sonnet-5,team_silent,none,standard,all24_e5,0,outside main corpus,120
+silent_e1_5,gpt-5.6-sol,team_silent,none,standard,all24_e5,0,outside main corpus,120
+silent_e1_5,gpt-5.6-terra,team_silent,none,standard,all24_e5,0,outside main corpus,60
+silent_e1_5,gpt-5.6-terra,team_silent,none,standard,all24_e5_fix4,0,outside main corpus,60
+silent_e1_5,qwen3.8-max,team_silent,none,standard,all24_e5,0,outside main corpus,120

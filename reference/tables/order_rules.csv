@@ -1,0 +1,16 @@
+mode,method,cases,zero,misses,served
+ten_shot,binomial,960,42,95,13861
+ten_shot,beta_binomial,960,57,86,13616
+ten_shot,shock,960,57,86,13616
+ten_shot,empirical,960,68,90,13713
+ten_shot,shrinkage,960,52,95,13701
+ten_shot,always_coordinator,960,75,101,13523
+ten_shot,always_team,960,13,177,11774
+cold,binomial,960,75,101,13523
+cold,beta_binomial,960,73,91,13470
+cold,shock,960,73,91,13452
+cold,empirical,960,72,98,13456
+cold,shrinkage,960,73,91,13525
+cold,always_coordinator,960,75,101,13523
+cold,always_team,960,13,177,11774
+ten_shot,local,960,56,86,13652

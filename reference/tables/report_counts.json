@@ -1,0 +1,11 @@
+{
+  "possible": 37242,
+  "matched": 259,
+  "same_M": 9,
+  "half_to_tie": 14,
+  "changed_cells": 53,
+  "half_changed": 13,
+  "half_reversed": 0,
+  "strict": 3,
+  "strict_comparisons": 11
+}

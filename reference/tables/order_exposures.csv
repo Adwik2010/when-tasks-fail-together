@@ -1,0 +1,7 @@
+variant,form,sessions,misses,exposed,total,unserved,unserved_in_miss
+both,coordinator,1920,195,4109,33440,6152,3679
+both,team,1920,364,6531,33440,9992,4770
+assembled,coordinator,960,32,739,16720,1856,543
+assembled,team,960,42,623,16720,2427,432
+scattered,coordinator,960,163,3370,16720,4296,3136
+scattered,team,960,322,5908,16720,7565,4338

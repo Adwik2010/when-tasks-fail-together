@@ -1,0 +1,53 @@
+{
+  "claude-3-7-sonnet-20250219": {
+    "agent_args": {
+      "temperature": 0.0
+    },
+    "environment_sha256": "47d210ce450678b19e3b7c1b389b171ee831bee8a588c61e0314df5ab31c2449",
+    "errors": 10,
+    "logged_commit": "f125e68a2cdc6161f11a4c611413ea4a0918edac",
+    "seed": 300,
+    "simulator": "gpt-4.1-2025-04-14",
+    "simulator_args": {
+      "temperature": 0.0
+    },
+    "steps": 200,
+    "task_mismatches": [],
+    "trials": 4,
+    "user_sha256": "01391431eeebc029b3472e4f17fb30e58f2444fc02775783b4b46a7ec412cb7f"
+  },
+  "gpt-4.1-2025-04-14": {
+    "agent_args": {
+      "temperature": 0.0
+    },
+    "environment_sha256": "47d210ce450678b19e3b7c1b389b171ee831bee8a588c61e0314df5ab31c2449",
+    "errors": 10,
+    "logged_commit": "f125e68a2cdc6161f11a4c611413ea4a0918edac",
+    "seed": 300,
+    "simulator": "gpt-4.1-2025-04-14",
+    "simulator_args": {
+      "temperature": 0.0
+    },
+    "steps": 200,
+    "task_mismatches": [],
+    "trials": 4,
+    "user_sha256": "01391431eeebc029b3472e4f17fb30e58f2444fc02775783b4b46a7ec412cb7f"
+  },
+  "o4-mini-2025-04-16": {
+    "agent_args": {
+      "reasoning_effort": "high"
+    },
+    "environment_sha256": "47d210ce450678b19e3b7c1b389b171ee831bee8a588c61e0314df5ab31c2449",
+    "errors": 10,
+    "logged_commit": "f125e68a2cdc6161f11a4c611413ea4a0918edac",
+    "seed": 300,
+    "simulator": "gpt-4.1-2025-04-14",
+    "simulator_args": {
+      "temperature": 0.0
+    },
+    "steps": 200,
+    "task_mismatches": [],
+    "trials": 4,
+    "user_sha256": "01391431eeebc029b3472e4f17fb30e58f2444fc02775783b4b46a7ec412cb7f"
+  }
+}

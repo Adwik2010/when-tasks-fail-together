@@ -1,0 +1,496 @@
+{
+  "python": "3.12.15",
+  "numpy": "2.5.5",
+  "sha256": {
+    "episodes_of_record.csv.gz": "f2e30ae61d603a9d5c11b4602a09dd48137a4ac98878b3cbfc70a4248b63ad3d",
+    "reference.json": "aa5bfbdc1796186af943471745e759b88f94c209db173dae48d29620b552b744"
+  },
+  "episodes": {
+    "corpus_of_record": 4388,
+    "silent_e1_5": 600,
+    "mitigations_e1_10": 1440
+  },
+  "matched": {
+    "cells": 600,
+    "pooled": 75,
+    "paired": 30,
+    "anchors": 20,
+    "paired_anchors": 4
+  },
+  "witness_sha256": "8391d3608652b34ec167acda0ca8b70d2720ee4ea5204962ae368ab278c1d59f",
+  "candidates": 259,
+  "rejected": [],
+  "verified": 259,
+  "verified_triples": 53,
+  "verified_model_scenario_pairs": 49,
+  "verified_scenario_names": 20,
+  "scenarios_recomputed": 259,
+  "pools_recomputed": 518,
+  "half": {
+    "changed": {
+      "witness_cutoffs": 65,
+      "witnesses": 65,
+      "triples": 13,
+      "model_scenario_pairs": 13,
+      "scenario_names": 9,
+      "triple_cutoffs": 13,
+      "model_scenario_cutoffs": 13
+    },
+    "same_order": {
+      "witness_cutoffs": 51,
+      "witnesses": 51,
+      "triples": 10,
+      "model_scenario_pairs": 10,
+      "scenario_names": 7,
+      "triple_cutoffs": 10,
+      "model_scenario_cutoffs": 10
+    },
+    "create_tie": {
+      "witness_cutoffs": 14,
+      "witnesses": 14,
+      "triples": 3,
+      "model_scenario_pairs": 3,
+      "scenario_names": 2,
+      "triple_cutoffs": 3,
+      "model_scenario_cutoffs": 3
+    },
+    "break_tie": {
+      "witness_cutoffs": 0,
+      "witnesses": 0,
+      "triples": 0,
+      "model_scenario_pairs": 0,
+      "scenario_names": 0,
+      "triple_cutoffs": 0,
+      "model_scenario_cutoffs": 0
+    },
+    "strict_reversal": {
+      "witness_cutoffs": 0,
+      "witnesses": 0,
+      "triples": 0,
+      "model_scenario_pairs": 0,
+      "scenario_names": 0,
+      "triple_cutoffs": 0,
+      "model_scenario_cutoffs": 0
+    },
+    "order_or_tie_changed": {
+      "witness_cutoffs": 14,
+      "witnesses": 14,
+      "triples": 3,
+      "model_scenario_pairs": 3,
+      "scenario_names": 2,
+      "triple_cutoffs": 3,
+      "model_scenario_cutoffs": 3
+    },
+    "reversal_examples": [],
+    "changes": [
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "amiodarone_qt_split"
+        ],
+        11,
+        22,
+        7,
+        5,
+        1
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "carbamazepine_fluconazole_split"
+        ],
+        9,
+        18,
+        2,
+        3,
+        3
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "insulin_steroids_split"
+        ],
+        7,
+        14,
+        6,
+        4,
+        0
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "insulin_steroids_split"
+        ],
+        7,
+        14,
+        6,
+        5,
+        0
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "lithium_dehydration_split"
+        ],
+        5,
+        10,
+        13,
+        12,
+        0
+      ],
+      [
+        [
+          "claude-sonnet-5",
+          "team",
+          "theophylline_cipro_plain"
+        ],
+        8,
+        16,
+        2,
+        1,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "amiodarone_qt_split"
+        ],
+        11,
+        22,
+        3,
+        5,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "lithium_dehydration_split"
+        ],
+        5,
+        10,
+        5,
+        7,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "lithium_dehydration_split"
+        ],
+        5,
+        10,
+        5,
+        6,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "phenytoin_toxicity_split"
+        ],
+        15,
+        30,
+        19,
+        18,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "theophylline_cipro_split"
+        ],
+        8,
+        16,
+        12,
+        14,
+        6
+      ],
+      [
+        [
+          "gpt-5.6-sol",
+          "team",
+          "warfarin_inr_split"
+        ],
+        3,
+        6,
+        1,
+        0,
+        0
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "carbamazepine_fluconazole_split"
+        ],
+        9,
+        18,
+        1,
+        2,
+        2
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "digoxin_clarithro_split"
+        ],
+        6,
+        12,
+        19,
+        18,
+        4
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "insulin_steroids_split"
+        ],
+        7,
+        14,
+        16,
+        15,
+        0
+      ]
+    ]
+  },
+  "all_cutoffs": {
+    "changed": {
+      "witness_cutoffs": 916,
+      "witnesses": 259,
+      "triples": 53,
+      "model_scenario_pairs": 49,
+      "scenario_names": 20,
+      "triple_cutoffs": 229,
+      "model_scenario_cutoffs": 224
+    },
+    "same_order": {
+      "witness_cutoffs": 786,
+      "witnesses": 259,
+      "triples": 53,
+      "model_scenario_pairs": 49,
+      "scenario_names": 20,
+      "triple_cutoffs": 200,
+      "model_scenario_cutoffs": 195
+    },
+    "create_tie": {
+      "witness_cutoffs": 52,
+      "witnesses": 48,
+      "triples": 12,
+      "model_scenario_pairs": 12,
+      "scenario_names": 9,
+      "triple_cutoffs": 14,
+      "model_scenario_cutoffs": 14
+    },
+    "break_tie": {
+      "witness_cutoffs": 67,
+      "witnesses": 65,
+      "triples": 12,
+      "model_scenario_pairs": 12,
+      "scenario_names": 10,
+      "triple_cutoffs": 15,
+      "model_scenario_cutoffs": 15
+    },
+    "strict_reversal": {
+      "witness_cutoffs": 11,
+      "witnesses": 11,
+      "triples": 3,
+      "model_scenario_pairs": 3,
+      "scenario_names": 3,
+      "triple_cutoffs": 3,
+      "model_scenario_cutoffs": 3
+    },
+    "order_or_tie_changed": {
+      "witness_cutoffs": 130,
+      "witnesses": 122,
+      "triples": 24,
+      "model_scenario_pairs": 24,
+      "scenario_names": 15,
+      "triple_cutoffs": 31,
+      "model_scenario_cutoffs": 31
+    },
+    "reversal_examples": [
+      [
+        [
+          "claude-opus-5",
+          "coordinator",
+          "gliclazide_fluconazole_split"
+        ],
+        27,
+        28,
+        8,
+        10,
+        9
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "phenytoin_toxicity_split"
+        ],
+        8,
+        30,
+        7,
+        9,
+        8
+      ],
+      [
+        [
+          "gpt-5.6-terra",
+          "team",
+          "theophylline_cipro_plain"
+        ],
+        15,
+        16,
+        8,
+        10,
+        9
+      ]
+    ]
+  },
+  "sensitivity": {
+    "same_met_per_episode": {
+      "witnesses": 9,
+      "triples": 5,
+      "half": {
+        "witness_cutoffs": 3,
+        "witnesses": 3,
+        "triples": 1,
+        "model_scenario_pairs": 1,
+        "scenario_names": 1,
+        "triple_cutoffs": 1,
+        "model_scenario_cutoffs": 1
+      },
+      "reversals": {
+        "witness_cutoffs": 0,
+        "witnesses": 0,
+        "triples": 0,
+        "model_scenario_pairs": 0,
+        "scenario_names": 0,
+        "triple_cutoffs": 0,
+        "model_scenario_cutoffs": 0
+      }
+    },
+    "same_gap_per_episode": {
+      "witnesses": 104,
+      "triples": 22,
+      "half": {
+        "witness_cutoffs": 25,
+        "witnesses": 25,
+        "triples": 5,
+        "model_scenario_pairs": 5,
+        "scenario_names": 5,
+        "triple_cutoffs": 5,
+        "model_scenario_cutoffs": 5
+      },
+      "reversals": {
+        "witness_cutoffs": 6,
+        "witnesses": 6,
+        "triples": 2,
+        "model_scenario_pairs": 2,
+        "scenario_names": 2,
+        "triple_cutoffs": 2,
+        "model_scenario_cutoffs": 2
+      }
+    },
+    "met_change_at_most_one": {
+      "witnesses": 145,
+      "triples": 39,
+      "half": {
+        "witness_cutoffs": 37,
+        "witnesses": 37,
+        "triples": 9,
+        "model_scenario_pairs": 9,
+        "scenario_names": 9,
+        "triple_cutoffs": 9,
+        "model_scenario_cutoffs": 9
+      },
+      "reversals": {
+        "witness_cutoffs": 8,
+        "witnesses": 8,
+        "triples": 3,
+        "model_scenario_pairs": 3,
+        "scenario_names": 3,
+        "triple_cutoffs": 3,
+        "model_scenario_cutoffs": 3
+      }
+    },
+    "joint_feasible_at_original_met": {
+      "witnesses": 9,
+      "triples": 5,
+      "half": {
+        "witness_cutoffs": 3,
+        "witnesses": 3,
+        "triples": 1,
+        "model_scenario_pairs": 1,
+        "scenario_names": 1,
+        "triple_cutoffs": 1,
+        "model_scenario_cutoffs": 1
+      },
+      "reversals": {
+        "witness_cutoffs": 0,
+        "witnesses": 0,
+        "triples": 0,
+        "model_scenario_pairs": 0,
+        "scenario_names": 0,
+        "triple_cutoffs": 0,
+        "model_scenario_cutoffs": 0
+      }
+    },
+    "gap_can_be_held_fixed": {
+      "witnesses": 255,
+      "triples": 53,
+      "half": {
+        "witness_cutoffs": 65,
+        "witnesses": 65,
+        "triples": 13,
+        "model_scenario_pairs": 13,
+        "scenario_names": 9,
+        "triple_cutoffs": 13,
+        "model_scenario_cutoffs": 13
+      },
+      "reversals": {
+        "witness_cutoffs": 11,
+        "witnesses": 11,
+        "triples": 3,
+        "model_scenario_pairs": 3,
+        "scenario_names": 3,
+        "triple_cutoffs": 3,
+        "model_scenario_cutoffs": 3
+      }
+    },
+    "flagged_rows_unchanged": {
+      "witnesses": 256,
+      "triples": 52,
+      "half": {
+        "witness_cutoffs": 65,
+        "witnesses": 65,
+        "triples": 13,
+        "model_scenario_pairs": 13,
+        "scenario_names": 9,
+        "triple_cutoffs": 13,
+        "model_scenario_cutoffs": 13
+      },
+      "reversals": {
+        "witness_cutoffs": 11,
+        "witnesses": 11,
+        "triples": 3,
+        "model_scenario_pairs": 3,
+        "scenario_names": 3,
+        "triple_cutoffs": 3,
+        "model_scenario_cutoffs": 3
+      }
+    }
+  }
+}

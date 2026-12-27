@@ -1,0 +1,23 @@
+{
+  "dimensions": {
+    "fixed_bits": 6350,
+    "bytes": 794,
+    "sum_bits": 6416,
+    "ambiguous": 192,
+    "maximum": 47129212243960
+  },
+  "moments": {
+    "fixed_bits": 1207,
+    "bytes": 151,
+    "sum_bits": 1272,
+    "ambiguous": 147,
+    "maximum": 29619907
+  },
+  "with_zero": {
+    "fixed_bits": 1119,
+    "bytes": 140,
+    "sum_bits": 1178,
+    "ambiguous": 143,
+    "maximum": 5901679
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "standalone": {
+    "V_obs": 0.02376644122155035,
+    "V_ind": 0.010191475252652502,
+    "delta": 0.013574965968897847,
+    "mean": 0.677981922398589,
+    "tail": 0.2,
+    "ref": 0.1454389574759945,
+    "ratio": 2.33199224178705,
+    "N_cells": 34,
+    "N_trials": 102,
+    "N_slots": 297,
+    "N_observations": 891
+  },
+  "absolute_differences": {
+    "V_obs": 0.0,
+    "V_ind": 0.0,
+    "delta": 0.0,
+    "mean": 0.0,
+    "tail": 2.7755575615628914e-17,
+    "ref": 5.551115123125783e-17,
+    "ratio": 0.0,
+    "N_cells": 0,
+    "N_trials": 0,
+    "N_slots": 0,
+    "N_observations": 0
+  },
+  "tolerance": 1e-10
+}

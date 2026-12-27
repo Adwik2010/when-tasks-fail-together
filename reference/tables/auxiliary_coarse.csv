@@ -1,0 +1,94 @@
+group,stratum,epochs_per_arm,coordinator_hi,team_D,coordinator_information,diff_upper_bound,certifies_coordinator
+pooled,all,1920,476,348,T,128,0
+condition,assembled,960,159,39,T,120,0
+condition,scattered,960,317,309,T,8,0
+model,claude-opus-5,480,125,51,T,74,0
+model,claude-sonnet-5,480,164,104,T,60,0
+model,gpt-5.6-sol,480,38,73,T,-35,1
+model,gpt-5.6-terra,480,149,120,T,29,0
+omit_pair,amiodarone_qt,1760,438,331,T,107,0
+omit_pair,azathioprine_allopurinol,1760,413,284,T,129,0
+omit_pair,carbamazepine_fluconazole,1760,450,337,T,113,0
+omit_pair,clozapine_infection,1760,423,339,T,84,0
+omit_pair,digoxin_clarithro,1760,425,288,T,137,0
+omit_pair,gliclazide_fluconazole,1760,445,346,T,99,0
+omit_pair,insulin_steroids,1760,455,326,T,129,0
+omit_pair,lithium_dehydration,1760,462,317,T,145,0
+omit_pair,mtx_trimethoprim,1760,468,345,T,123,0
+omit_pair,phenytoin_toxicity,1760,410,287,T,123,0
+omit_pair,theophylline_cipro,1760,406,294,T,112,0
+omit_pair,warfarin_inr,1760,441,334,T,107,0
+omit_model,claude-opus-5,1440,351,297,T,54,0
+model_condition,claude-opus-5 assembled,240,66,36,T,30,0
+model_condition,claude-opus-5 scattered,240,59,15,T,44,0
+omit_model,claude-sonnet-5,1440,312,244,T,68,0
+model_condition,claude-sonnet-5 assembled,240,45,1,T,44,0
+model_condition,claude-sonnet-5 scattered,240,119,103,T,16,0
+omit_model,gpt-5.6-sol,1440,438,275,T,163,0
+model_condition,gpt-5.6-sol assembled,240,10,1,T,9,0
+model_condition,gpt-5.6-sol scattered,240,28,72,T,-44,1
+omit_model,gpt-5.6-terra,1440,327,228,T,99,0
+model_condition,gpt-5.6-terra assembled,240,38,1,T,37,0
+model_condition,gpt-5.6-terra scattered,240,111,119,T,-8,1
+pooled,all,1920,285,348,TQ,-63,1
+condition,assembled,960,70,39,TQ,31,0
+condition,scattered,960,215,309,TQ,-94,1
+model,claude-opus-5,480,43,51,TQ,-8,1
+model,claude-sonnet-5,480,125,104,TQ,21,0
+model,gpt-5.6-sol,480,14,73,TQ,-59,1
+model,gpt-5.6-terra,480,103,120,TQ,-17,1
+omit_pair,amiodarone_qt,1760,260,331,TQ,-71,1
+omit_pair,azathioprine_allopurinol,1760,238,284,TQ,-46,1
+omit_pair,carbamazepine_fluconazole,1760,272,337,TQ,-65,1
+omit_pair,clozapine_infection,1760,253,339,TQ,-86,1
+omit_pair,digoxin_clarithro,1760,258,288,TQ,-30,1
+omit_pair,gliclazide_fluconazole,1760,262,346,TQ,-84,1
+omit_pair,insulin_steroids,1760,279,326,TQ,-47,1
+omit_pair,lithium_dehydration,1760,284,317,TQ,-33,1
+omit_pair,mtx_trimethoprim,1760,284,345,TQ,-61,1
+omit_pair,phenytoin_toxicity,1760,230,287,TQ,-57,1
+omit_pair,theophylline_cipro,1760,234,294,TQ,-60,1
+omit_pair,warfarin_inr,1760,281,334,TQ,-53,1
+omit_model,claude-opus-5,1440,242,297,TQ,-55,1
+model_condition,claude-opus-5 assembled,240,21,36,TQ,-15,1
+model_condition,claude-opus-5 scattered,240,22,15,TQ,7,0
+omit_model,claude-sonnet-5,1440,160,244,TQ,-84,1
+model_condition,claude-sonnet-5 assembled,240,29,1,TQ,28,0
+model_condition,claude-sonnet-5 scattered,240,96,103,TQ,-7,1
+omit_model,gpt-5.6-sol,1440,271,275,TQ,-4,1
+model_condition,gpt-5.6-sol assembled,240,1,1,TQ,0,0
+model_condition,gpt-5.6-sol scattered,240,13,72,TQ,-59,1
+omit_model,gpt-5.6-terra,1440,182,228,TQ,-46,1
+model_condition,gpt-5.6-terra assembled,240,19,1,TQ,18,0
+model_condition,gpt-5.6-terra scattered,240,84,119,TQ,-35,1
+pooled,all,1920,252,348,TQZ,-96,1
+condition,assembled,960,63,39,TQZ,24,0
+condition,scattered,960,189,309,TQZ,-120,1
+model,claude-opus-5,480,37,51,TQZ,-14,1
+model,claude-sonnet-5,480,117,104,TQZ,13,0
+model,gpt-5.6-sol,480,9,73,TQZ,-64,1
+model,gpt-5.6-terra,480,89,120,TQZ,-31,1
+omit_pair,amiodarone_qt,1760,229,331,TQZ,-102,1
+omit_pair,azathioprine_allopurinol,1760,213,284,TQZ,-71,1
+omit_pair,carbamazepine_fluconazole,1760,241,337,TQZ,-96,1
+omit_pair,clozapine_infection,1760,225,339,TQZ,-114,1
+omit_pair,digoxin_clarithro,1760,228,288,TQZ,-60,1
+omit_pair,gliclazide_fluconazole,1760,234,346,TQZ,-112,1
+omit_pair,insulin_steroids,1760,246,326,TQZ,-80,1
+omit_pair,lithium_dehydration,1760,251,317,TQZ,-66,1
+omit_pair,mtx_trimethoprim,1760,251,345,TQZ,-94,1
+omit_pair,phenytoin_toxicity,1760,199,287,TQZ,-88,1
+omit_pair,theophylline_cipro,1760,206,294,TQZ,-88,1
+omit_pair,warfarin_inr,1760,249,334,TQZ,-85,1
+omit_model,claude-opus-5,1440,215,297,TQZ,-82,1
+model_condition,claude-opus-5 assembled,240,21,36,TQZ,-15,1
+model_condition,claude-opus-5 scattered,240,16,15,TQZ,1,0
+omit_model,claude-sonnet-5,1440,135,244,TQZ,-109,1
+model_condition,claude-sonnet-5 assembled,240,24,1,TQZ,23,0
+model_condition,claude-sonnet-5 scattered,240,93,103,TQZ,-10,1
+omit_model,gpt-5.6-sol,1440,243,275,TQZ,-32,1
+model_condition,gpt-5.6-sol assembled,240,1,1,TQZ,0,0
+model_condition,gpt-5.6-sol scattered,240,8,72,TQZ,-64,1
+omit_model,gpt-5.6-terra,1440,163,228,TQZ,-65,1
+model_condition,gpt-5.6-terra assembled,240,17,1,TQZ,16,0
+model_condition,gpt-5.6-terra scattered,240,72,119,TQZ,-47,1

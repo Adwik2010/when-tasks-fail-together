@@ -1,0 +1,7 @@
+condition,cells,trials,eligible_rows
+release grid,50,146,1268
+three repeats and verified mask,47,141,1227
+same configuration,40,120,1038
+complete memory samples,35,105,918
+no uncertain overrun time,34,102,891
+no post-phase activity,24,72,639

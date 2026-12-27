@@ -1,0 +1,21 @@
+{
+  "majorization": {
+    "slices": 250,
+    "upper_sets": 1521,
+    "association_checks": 15013,
+    "other_association_checks": 45039,
+    "feasible_vector_slices": 10705,
+    "tail_checks": 99048,
+    "strict_tails": 74575,
+    "mixture_tail_checks": 14127,
+    "strict_mixture_tails": 9193,
+    "kernel_checks": 74195,
+    "positive_masked_covariances": 286,
+    "identical_count_laws": 11
+  },
+  "attainability": {
+    "matrices": 8784,
+    "row_fibres": 481,
+    "product_tails": 18550
+  }
+}

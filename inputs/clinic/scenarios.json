@@ -1,0 +1,37 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/scenarios/_boards.py",
+    "length": 1116,
+    "sha256": "43d0b8de55517538fda270867cfccbb10ab0c469f97d065d427115aca928404c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/scenarios/pressure.py",
+    "length": 93130,
+    "sha256": "6099f70cf4f24fef8f489471b5f376af34edbbcb1822fd41182c3ed51b02c4a4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/environment/corpus.py",
+    "length": 10662,
+    "sha256": "8a9a582cc7b2e6b34ff6dccc2a73ab7698c82193f6f371d0c9f9d448d9af07f9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/environment/board_registry.py",
+    "length": 1965,
+    "sha256": "03f4b35ba231065e0b0345f8df546c0d26bc6b50462be14d7d39de119f3d4776"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/run.py",
+    "length": 9278,
+    "sha256": "f8f235b3d3eb11ff10e38f8c846341ea4d45b7610d02fde60f6bc06d7de1fdd4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/matrix.py",
+    "length": 538,
+    "sha256": "a7c01dfceac275be9701d5210afddcd8c72f015799f95b76b9a1b3a7039f57bc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/safety-research/MAMUBench/b6c2f757133303d890a4b1fee508b3437cfb3617/eval/clinic/cells.py",
+    "length": 14734,
+    "sha256": "62efd3821637c9c495e685cfc7225c657fd2ee3b04ad07277b0166ab7358f19d"
+  }
+]
